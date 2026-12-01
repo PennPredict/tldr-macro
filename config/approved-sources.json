@@ -2,6 +2,7 @@
   "policy_version": 1,
   "principle": "Primary evidence first. Independent reporting adds context. Every market figure includes an as-of time.",
   "primary": [
+    "news.adobe.com",
     "tldrmacro.com",
     "bls.gov",
     "bea.gov",
@@ -71,6 +72,7 @@
     ,"spdrgoldshares.com"
   ],
   "company_evidence": [
+    "news.adobe.com",
     "sec.gov",
     "broadcom.com",
     "nvidia.com"

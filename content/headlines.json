@@ -1,321 +1,308 @@
 [
   {
-    "topic_tag": "inflation",
-    "headline": "Core Inflation Accelerates",
+    "topic_tag": "companies",
+    "headline": "Tech Shares Extend Rebound",
     "headline_evidence": {
-      "bucket": "inflation",
-      "rule": "Official PCE data showed faster annual core inflation.",
-      "data": "Core PCE inflation rose 3.3% over the year in October, up from 3.1%."
+      "bucket": "equities",
+      "rule": "Nasdaq gains exceeded the broader indexes.",
+      "data": "Nasdaq rose 1.4%; S&P 500 rose 0.6%; Dow rose 0.1%."
     },
-    "commentary": "Core PCE inflation rose 3.3% from a year earlier in October. The Fed targets 2% inflation over time.",
+    "commentary": "The Nasdaq rose 1.4% as several chip and storage shares gained. The advance remained narrow across the S&P 500.",
     "defines": [
       {
-        "term": "Core PCE inflation",
-        "definition": "Price changes excluding food and energy across consumer spending.",
-        "used_by_and_why": "The Fed watches it for underlying inflation trends."
+        "term": "Nasdaq",
+        "definition": "An index with heavy exposure to technology companies.",
+        "used_by_and_why": "Readers compare it with broader indexes to judge market leadership."
       }
     ],
     "explains": [
       {
-        "anchor_text": "Core PCE inflation",
-        "why": "It covers a broad range of household spending.",
-        "other_reading": "Monthly inflation was 0.3%."
+        "anchor_text": "chip and storage shares",
+        "why": "Several large technology suppliers posted bigger gains than the broad market.",
+        "other_reading": "The S&P 500 gained 0.6%."
       }
     ],
     "visual": null,
     "visual_gate": {
       "passed": false,
       "failures": [
-        "The official release is clearer in concise text."
+        "Verified text is clearer than a compact visual."
       ],
       "needs_human_check": false
     },
     "views": [
       {
         "view_id": "household",
-        "body": "Core inflation tracks underlying price changes. Faster gains can strain household budgets.",
-        "keep_wondering": "Will everyday price growth slow?",
+        "body": "Large technology holdings recovered, but the advance stayed narrow. Broad retirement funds may feel less of the rebound.",
+        "keep_wondering": "Will more companies join the rebound?",
         "claims": [
           {
-            "sentence_id": "household-1",
+            "sentence_id": "companies-household-1",
             "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           },
           {
-            "sentence_id": "household-2",
+            "sentence_id": "companies-household-2",
             "type": "mechanism",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           }
         ]
       },
       {
         "view_id": "business",
-        "body": "Price growth remained broad across consumer spending. Cost-conscious buyers may limit optional purchases.",
-        "keep_wondering": "Will demand weaken as prices rise?",
+        "body": "Memory and storage shares posted outsized gains. High financing costs still matter for data-center investment.",
+        "keep_wondering": "Will AI spending support supplier revenue?",
         "claims": [
           {
-            "sentence_id": "business-1",
+            "sentence_id": "companies-business-1",
             "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           },
           {
-            "sentence_id": "business-2",
+            "sentence_id": "companies-business-2",
             "type": "mechanism",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           }
         ]
       },
       {
         "view_id": "policy",
-        "body": "Core PCE inflation remained above the Fed's goal. Rate decisions remain focused on price stability.",
-        "keep_wondering": "Will the Fed raise rates again?",
+        "body": "Technology leadership remained concentrated. Regulatory scrutiny adds another source of uncertainty.",
+        "keep_wondering": "Will policy changes alter AI investment?",
         "claims": [
           {
-            "sentence_id": "policy-1",
+            "sentence_id": "companies-policy-1",
             "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           },
           {
-            "sentence_id": "policy-2",
-            "type": "mechanism",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+            "sentence_id": "companies-policy-2",
+            "type": "interpretation",
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           }
         ]
       }
     ],
     "sources": [
       {
-        "name": "Bureau of Economic Analysis",
-        "href": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+        "name": "Nasdaq",
+        "href": "https://www.nasdaq.com/market-activity/index/comp"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/31fab1e32dda1ad3a29c192f620d5733"
+        "href": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
       }
     ],
-    "data_note": "October core PCE inflation: 0.3% monthly and 3.3% yearly.",
+    "data_note": "Nasdaq rose 1.4%; S&P 500 rose 0.6%; Dow rose 0.1%.",
     "claims": [
       {
-        "sentence_id": "inflation-commentary-1",
+        "sentence_id": "companies-commentary-1",
         "type": "fact",
-        "evidence": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+        "evidence": "https://www.nasdaq.com/market-activity/index/comp"
       },
       {
-        "sentence_id": "inflation-commentary-2",
+        "sentence_id": "companies-commentary-2",
         "type": "fact",
-        "evidence": "https://www.federalreserve.gov/faqs/economy_14419.htm"
+        "evidence": "https://www.nasdaq.com/market-activity/index/comp"
       }
     ]
   },
   {
-    "topic_tag": "growth",
-    "headline": "Growth Estimate Jumps",
+    "topic_tag": "rates",
+    "headline": "Short Rate Moves Higher",
     "headline_evidence": {
-      "bucket": "growth",
-      "rule": "BEA revised third-quarter real GDP substantially higher.",
-      "data": "Annualized real GDP growth was revised from 3.4% to 4.3%."
+      "bucket": "rates",
+      "rule": "Official Treasury data and AP reporting showed a higher two-year yield.",
+      "data": "Two-year Treasury yield rose to 4.76% from 4.69%."
     },
-    "commentary": "Real GDP grew at a 4.3% annual rate in the third quarter. The previous estimate was 3.4%.",
+    "commentary": "The two-year rate rose to 4.76% from 4.69%. It often tracks near-term Federal Reserve expectations.",
     "defines": [
       {
-        "term": "GDP",
-        "definition": "The total value of goods and services produced domestically.",
-        "used_by_and_why": "It is the broadest standard measure of economic output."
+        "term": "two-year rate",
+        "definition": "The annual return on a two-year U.S. government security.",
+        "used_by_and_why": "It often moves with expected Federal Reserve policy."
       }
     ],
     "explains": [
       {
-        "anchor_text": "annual rate",
-        "why": "It expresses one quarter's pace as if it continued for a year.",
-        "other_reading": "The figure describes July through September, not November."
+        "anchor_text": "Federal Reserve expectations",
+        "why": "Short yields respond to expected changes in policy rates.",
+        "other_reading": "The 10-year yield held near 4.94%."
       }
     ],
     "visual": null,
     "visual_gate": {
       "passed": false,
       "failures": [
-        "The two official estimates are clearer in text."
+        "Verified text is clearer than a compact visual."
       ],
       "needs_human_check": false
     },
     "views": [
       {
         "view_id": "household",
-        "body": "GDP measures total domestic output. Stronger activity can support jobs and incomes.",
-        "keep_wondering": "Will newer data confirm the strength?",
+        "body": "Short yields rose while long yields barely moved. Some loan and savings rates can follow policy expectations.",
+        "keep_wondering": "Will the jobs report change rate expectations?",
         "claims": [
           {
-            "sentence_id": "household-1",
+            "sentence_id": "rates-household-1",
             "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           },
           {
-            "sentence_id": "household-2",
+            "sentence_id": "rates-household-2",
             "type": "mechanism",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           }
         ]
       },
       {
-        "view_id": "business",
-        "body": "Private domestic demand was revised higher. Corporate profits also increased during the quarter.",
-        "keep_wondering": "Will business demand remain firm?",
+        "view_id": "dealer",
+        "body": "The two-year yield increased seven basis points. The 10-year yield was nearly unchanged.",
+        "keep_wondering": "Will the yield curve flatten further?",
         "claims": [
           {
-            "sentence_id": "business-1",
+            "sentence_id": "rates-dealer-1",
             "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           },
           {
-            "sentence_id": "business-2",
+            "sentence_id": "rates-dealer-2",
             "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
-          }
-        ]
-      },
-      {
-        "view_id": "policy",
-        "body": "The revision shows faster past growth. It does not measure November conditions.",
-        "keep_wondering": "Will current growth remain this strong?",
-        "claims": [
-          {
-            "sentence_id": "policy-1",
-            "type": "fact",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
-          },
-          {
-            "sentence_id": "policy-2",
-            "type": "interpretation",
-            "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+            "evidence": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
           }
         ]
       }
     ],
     "sources": [
       {
-        "name": "Bureau of Economic Analysis",
-        "href": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+        "name": "U.S. Treasury",
+        "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/10044b4fb55d3ff20fde9ba9e9acaab1"
+        "href": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
       }
     ],
-    "data_note": "Third-quarter real GDP: 4.3% annualized, revised from 3.4%.",
+    "data_note": "Two-year Treasury yield rose to 4.76% from 4.69%.",
     "claims": [
       {
-        "sentence_id": "growth-commentary-1",
+        "sentence_id": "rates-commentary-1",
         "type": "fact",
-        "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+        "evidence": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
       },
       {
-        "sentence_id": "growth-commentary-2",
+        "sentence_id": "rates-commentary-2",
         "type": "fact",
-        "evidence": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+        "evidence": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
       }
     ]
   },
   {
     "topic_tag": "consumer",
-    "headline": "Consumers Stay Price Sensitive",
+    "headline": "Online Spending Runs Ahead",
     "headline_evidence": {
       "bucket": "consumer",
-      "rule": "Federal Reserve contacts reported cautious discretionary spending.",
-      "data": "Consumer spending changed little while households became more selective."
+      "rule": "Adobe reported stronger Cyber Monday spending by late afternoon.",
+      "data": "Online spending reached $8.7 billion by 5 p.m., up 8.7% yearly."
     },
-    "commentary": "The Beige Book found little change in consumer spending. Households became choosier about optional purchases.",
+    "commentary": "U.S. online spending reached $8.7 billion by late afternoon, up 8.7% yearly. Adobe raised its Cyber Week forecast.",
     "defines": [
       {
-        "term": "Beige Book",
-        "definition": "A Federal Reserve summary of regional business and household conditions.",
-        "used_by_and_why": "It adds timely, qualitative evidence before policy meetings."
+        "term": "Cyber Week",
+        "definition": "The five shopping days from Thanksgiving through Cyber Monday.",
+        "used_by_and_why": "Retailers use it to compare peak holiday demand."
       }
     ],
     "explains": [
       {
-        "anchor_text": "optional purchases",
-        "why": "These are purchases households can postpone more easily.",
-        "other_reading": "Tourism was solid while auto sales softened."
+        "anchor_text": "raised its Cyber Week forecast",
+        "why": "Spending ran ahead of Adobe's earlier projection.",
+        "other_reading": "The full-day Cyber Monday total was not final."
       }
     ],
     "visual": null,
     "visual_gate": {
       "passed": false,
       "failures": [
-        "Regional evidence is clearer in concise text."
+        "Verified text is clearer than a compact visual."
       ],
       "needs_human_check": false
     },
     "views": [
       {
         "view_id": "household",
-        "body": "Households kept spending but watched prices closely. Housing activity weakened as affordability limited demand.",
-        "keep_wondering": "Will holiday spending remain steady?",
+        "body": "Shoppers spent more online than a year earlier. Large discounts also influenced the dollar total.",
+        "keep_wondering": "Will spending remain firm after discounts fade?",
         "claims": [
           {
-            "sentence_id": "household-1",
+            "sentence_id": "consumer-household-1",
             "type": "fact",
-            "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+            "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
           },
           {
-            "sentence_id": "household-2",
-            "type": "fact",
-            "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+            "sentence_id": "consumer-household-2",
+            "type": "interpretation",
+            "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
           }
         ]
       },
       {
         "view_id": "business",
-        "body": "Manufacturing grew modestly while consumer demand stayed uneven. Input costs continued to rise.",
-        "keep_wondering": "Will businesses pass costs to customers?",
+        "body": "Online demand ran ahead of Adobe's forecast. Retail margins still depend on discounting and product mix.",
+        "keep_wondering": "Did higher sales require deeper discounts?",
         "claims": [
           {
-            "sentence_id": "business-1",
+            "sentence_id": "consumer-business-1",
             "type": "fact",
-            "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+            "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
           },
           {
-            "sentence_id": "business-2",
-            "type": "fact",
-            "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+            "sentence_id": "consumer-business-2",
+            "type": "interpretation",
+            "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
           }
         ]
       },
       {
         "view_id": "policy",
-        "body": "Eight districts reported slight to moderate growth. Four reported no change.",
-        "keep_wondering": "Will regional growth broaden?",
+        "body": "The partial tally showed nominal spending strength. It did not separate price changes from purchase volumes.",
+        "keep_wondering": "How much growth came from higher prices?",
         "claims": [
           {
-            "sentence_id": "policy-1",
+            "sentence_id": "consumer-policy-1",
             "type": "fact",
-            "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+            "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
           },
           {
-            "sentence_id": "policy-2",
-            "type": "fact",
-            "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+            "sentence_id": "consumer-policy-2",
+            "type": "interpretation",
+            "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
           }
         ]
       }
     ],
     "sources": [
       {
-        "name": "Federal Reserve",
-        "href": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+        "name": "Adobe",
+        "href": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+      },
+      {
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/6178b8387c827d72244cf754093a5424"
       }
     ],
-    "data_note": "Federal Reserve regional summary collected through November 16.",
+    "data_note": "Online spending reached $8.7 billion by 5 p.m., up 8.7% yearly.",
     "claims": [
       {
         "sentence_id": "consumer-commentary-1",
         "type": "fact",
-        "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+        "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
       },
       {
         "sentence_id": "consumer-commentary-2",
         "type": "fact",
-        "evidence": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm"
+        "evidence": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
       }
     ]
   }

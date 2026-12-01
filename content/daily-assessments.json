@@ -1,20 +1,20 @@
 [
   {
-    "topic_tag": "inflation",
-    "outlook_effect": "changes",
-    "assessment": "Core inflation accelerated above the Fed's goal.",
-    "what_to_watch": "Whether November inflation begins to slow."
+    "topic_tag": "companies",
+    "outlook_effect": "reinforces",
+    "assessment": "Technology shares extended a narrow rebound.",
+    "what_to_watch": "Whether market gains broaden beyond large technology companies."
   },
   {
-    "topic_tag": "growth",
+    "topic_tag": "rates",
     "outlook_effect": "changes",
-    "assessment": "Third-quarter growth was revised sharply higher.",
-    "what_to_watch": "Whether newer spending and hiring data confirm it."
+    "assessment": "Short Treasury yields moved higher while long yields held steady.",
+    "what_to_watch": "Whether labor data lifts expected policy rates further."
   },
   {
     "topic_tag": "consumer",
     "outlook_effect": "reinforces",
-    "assessment": "Regional reports showed selective consumer spending.",
-    "what_to_watch": "Whether holiday demand holds up."
+    "assessment": "Online holiday spending ran ahead of Adobe's earlier forecast.",
+    "what_to_watch": "Whether demand holds after peak discounts end."
   }
 ]
