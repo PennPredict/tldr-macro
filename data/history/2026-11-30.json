@@ -1,0 +1,534 @@
+{
+  "edition_date": "2026-11-30",
+  "updated_at": "2026-11-30T16:15:00-05:00",
+  "summary": "S&P 500 rose; long-term yields held steady; Brent oil climbed.",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "kind": "equity_index",
+      "value": 732.92,
+      "display_value": "$732.92",
+      "baseline": "prior_close",
+      "prior_close": 728.32,
+      "change_percent": 0.63,
+      "display_change": "+0.63%",
+      "description": "SPY tracks large U.S. companies. It rose, but more index members fell than gained.",
+      "so_what": {
+        "channel_id": "sp500",
+        "context": {
+          "type": "signal",
+          "text": "",
+          "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "s-p--nov30-1",
+          "type": "mechanism",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/spy"
+        },
+        {
+          "sentence_id": "s-p--nov30-2",
+          "type": "fact",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/spy"
+        }
+      ],
+      "data_source": "State Street · SPY",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 728.32 · Monday close 732.92",
+      "points": [
+        722.29,
+        718.78,
+        716.7,
+        728.32,
+        732.92
+      ],
+      "sources": [
+        {
+          "name": "State Street · SPY",
+          "href": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy",
+          "type": "market_data"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "display_name": "S&P 500 fund (SPY)",
+      "source": "State Street · SPY",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy",
+      "summary_context": {}
+    },
+    {
+      "name": "10-year Treasury yield",
+      "kind": "yield",
+      "value": 4.93,
+      "display_value": "4.93%",
+      "baseline": "prior_close",
+      "prior_close": 4.94,
+      "change_percent": -0.2,
+      "display_change": "−0.20%",
+      "description": "The 10-year yield is a U.S. borrowing benchmark. It held near Friday's close.",
+      "so_what": {
+        "channel_id": "yield10",
+        "context": {
+          "type": "signal",
+          "text": "",
+          "evidence": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "-year-treasury-yield-nov30-1",
+          "type": "mechanism",
+          "evidence": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        },
+        {
+          "sentence_id": "-year-treasury-yield-nov30-2",
+          "type": "fact",
+          "evidence": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+        }
+      ],
+      "data_source": "U.S. Treasury daily par yield curve",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 4.94 · Monday close 4.93",
+      "points": [
+        4.92,
+        4.91,
+        4.85,
+        4.94,
+        4.93
+      ],
+      "sources": [
+        {
+          "name": "U.S. Treasury daily par yield curve",
+          "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+          "type": "primary"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "display_name": "10-year Treasury yield",
+      "source": "U.S. Treasury daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "proxy_direction": null,
+      "summary_context": {}
+    },
+    {
+      "name": "Brent crude oil",
+      "kind": "commodity",
+      "value": 59.41,
+      "display_value": "$59.41",
+      "baseline": "prior_close",
+      "prior_close": 58.93,
+      "change_percent": 0.81,
+      "display_change": "+0.81%",
+      "description": "BNO tracks Brent-linked oil futures. It rose even as front-month Brent futures finished lower.",
+      "so_what": {
+        "channel_id": "brent",
+        "context": {
+          "type": "attributed",
+          "text": "Oil prices can reach fuel, shipping, and household energy costs.",
+          "source_url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/prices-and-outlook.php",
+          "evidence": "Energy cost transmission."
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "brent-crude-oil-nov30-1",
+          "type": "mechanism",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/bno"
+        },
+        {
+          "sentence_id": "brent-crude-oil-nov30-2",
+          "type": "fact",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/bno"
+        }
+      ],
+      "data_source": "United States Commodity Funds · BNO",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 58.93 · Monday close 59.41",
+      "points": [
+        56.66,
+        57.75,
+        59.4,
+        58.93,
+        59.41
+      ],
+      "sources": [
+        {
+          "name": "United States Commodity Funds · BNO",
+          "href": "https://www.uscfinvestments.com/bno",
+          "type": "market_data"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "display_name": "Brent oil fund (BNO)",
+      "source": "United States Commodity Funds · BNO",
+      "url": "https://www.uscfinvestments.com/bno",
+      "summary_context": {}
+    },
+    {
+      "name": "Nasdaq Composite",
+      "kind": "equity_index",
+      "value": 24479.21,
+      "display_value": "24,479.21",
+      "baseline": "prior_close",
+      "prior_close": 24129.5,
+      "change_percent": 1.45,
+      "display_change": "+1.45%",
+      "description": "The Nasdaq tracks many tech companies. It led major indexes higher.",
+      "so_what": {
+        "channel_id": "nasdaq",
+        "context": {
+          "type": "signal",
+          "text": "",
+          "evidence": "https://www.nasdaq.com/market-activity/index/comp"
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "nasdaq-composite-nov30-1",
+          "type": "mechanism",
+          "evidence": "https://www.nasdaq.com/market-activity/index/comp"
+        },
+        {
+          "sentence_id": "nasdaq-composite-nov30-2",
+          "type": "fact",
+          "evidence": "https://www.nasdaq.com/market-activity/index/comp"
+        }
+      ],
+      "data_source": "Nasdaq market data · COMP",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 24129.5 · Monday close 24479.21",
+      "points": [
+        24089.56,
+        23733.54,
+        23585.8,
+        24129.5,
+        24479.21
+      ],
+      "sources": [
+        {
+          "name": "Nasdaq market data · COMP",
+          "href": "https://www.nasdaq.com/market-activity/index/comp",
+          "type": "market_data"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "source": "Nasdaq market data · COMP",
+      "url": "https://www.nasdaq.com/market-activity/index/comp",
+      "display_name": "Nasdaq Composite (index)",
+      "summary_context": {}
+    },
+    {
+      "name": "Dow Jones Industrial Average",
+      "kind": "equity_index",
+      "value": 507.43,
+      "display_value": "$507.43",
+      "baseline": "prior_close",
+      "prior_close": 507.6,
+      "change_percent": -0.03,
+      "display_change": "−0.03%",
+      "description": "DIA tracks 30 large U.S. companies. The fund was nearly unchanged Monday.",
+      "so_what": {
+        "channel_id": "dow",
+        "context": {
+          "type": "signal",
+          "text": "",
+          "evidence": "https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/"
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "dow-jones-industrial-average-nov30-1",
+          "type": "mechanism",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/dia"
+        },
+        {
+          "sentence_id": "dow-jones-industrial-average-nov30-2",
+          "type": "fact",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/dia"
+        }
+      ],
+      "data_source": "State Street · DIA",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 507.6 · Monday close 507.43",
+      "points": [
+        495.8,
+        499.74,
+        501.27,
+        507.6,
+        507.43
+      ],
+      "sources": [
+        {
+          "name": "State Street · DIA",
+          "href": "https://www.ssga.com/us/en/intermediary/etfs/spdr-dow-jones-industrial-average-etf-trust-dia",
+          "type": "market_data"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "display_name": "Dow fund (DIA)",
+      "source": "State Street · DIA",
+      "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-dow-jones-industrial-average-etf-trust-dia",
+      "summary_context": {}
+    },
+    {
+      "name": "Gold",
+      "kind": "commodity",
+      "value": 332.15,
+      "display_value": "$332.15",
+      "baseline": "prior_close",
+      "prior_close": 334.4,
+      "change_percent": -0.67,
+      "display_change": "−0.67%",
+      "description": "GLD tracks physical gold. It gave back part of Friday's gain.",
+      "so_what": {
+        "channel_id": "gold",
+        "context": {
+          "type": "signal",
+          "text": "",
+          "evidence": "https://fred.stlouisfed.org/series/GOLDAMGBD228NLBM"
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "gold-nov30-1",
+          "type": "mechanism",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/gld"
+        },
+        {
+          "sentence_id": "gold-nov30-2",
+          "type": "fact",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/gld"
+        }
+      ],
+      "data_source": "SPDR Gold Shares · GLD",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 334.4 · Monday close 332.15",
+      "points": [
+        333.02,
+        325.45,
+        327.45,
+        334.4,
+        332.15
+      ],
+      "sources": [
+        {
+          "name": "SPDR Gold Shares · GLD",
+          "href": "https://www.spdrgoldshares.com/usa/",
+          "type": "market_data"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "display_name": "Gold fund (GLD)",
+      "source": "SPDR Gold Shares · GLD",
+      "url": "https://www.spdrgoldshares.com/usa/",
+      "summary_context": {}
+    },
+    {
+      "name": "Silver",
+      "kind": "commodity",
+      "value": 38.8,
+      "display_value": "$38.80",
+      "baseline": "prior_close",
+      "prior_close": 39.4,
+      "change_percent": -1.52,
+      "display_change": "−1.52%",
+      "description": "SLV tracks silver prices. It fell after Friday's sharp advance.",
+      "so_what": {
+        "channel_id": "silver",
+        "context": {
+          "type": "signal",
+          "text": "",
+          "evidence": "https://www.cmegroup.com/markets/metals/precious/silver.html"
+        }
+      },
+      "explains": [],
+      "claims": [
+        {
+          "sentence_id": "silver-nov30-1",
+          "type": "mechanism",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/slv"
+        },
+        {
+          "sentence_id": "silver-nov30-2",
+          "type": "fact",
+          "evidence": "https://www.nasdaq.com/market-activity/etf/slv"
+        }
+      ],
+      "data_source": "iShares · SLV",
+      "fetched_at": "2026-11-30T16:00:00-05:00",
+      "range": "Friday close 39.4 · Monday close 38.8",
+      "points": [
+        38.91,
+        36.84,
+        37.1,
+        39.4,
+        38.8
+      ],
+      "sources": [
+        {
+          "name": "iShares · SLV",
+          "href": "https://www.ishares.com/us/products/239855/ishares-silver-trust-fund",
+          "type": "market_data"
+        }
+      ],
+      "series_dates": [
+        "2026-11-23T16:00:00-05:00",
+        "2026-11-24T16:00:00-05:00",
+        "2026-11-25T16:00:00-05:00",
+        "2026-11-27T13:00:00-05:00",
+        "2026-11-30T16:00:00-05:00"
+      ],
+      "available": true,
+      "frequency": "daily close",
+      "display_name": "Silver fund (SLV)",
+      "source": "iShares · SLV",
+      "url": "https://www.ishares.com/us/products/239855/ishares-silver-trust-fund",
+      "summary_context": {}
+    }
+  ],
+  "calendar": [
+    {
+      "date": "DEC 1",
+      "time": "10:00 AM ET",
+      "start_at": "2026-12-01T10:00:00-05:00",
+      "title": "ISM Manufacturing",
+      "definition": "Survey of U.S. factory activity.",
+      "prior": "October manufacturing survey · ISM",
+      "consensus": "",
+      "hot_label": "If activity strengthens",
+      "cool_label": "If activity weakens",
+      "hot": "Factory demand may remain firm.",
+      "cool": "Manufacturing momentum may slow.",
+      "source": "ISM release calendar",
+      "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "date": "DEC 1",
+      "time": "10:00 AM ET",
+      "start_at": "2026-12-01T10:00:00-05:00",
+      "title": "Job Openings",
+      "definition": "Counts open jobs, hiring, and worker departures.",
+      "prior": "September labor turnover report · BLS",
+      "consensus": "",
+      "hot_label": "If openings rise",
+      "cool_label": "If openings fall",
+      "hot": "Labor demand may remain strong.",
+      "cool": "Hiring demand may be cooling.",
+      "source": "BLS release calendar",
+      "href": "https://www.bls.gov/schedule/2026/"
+    },
+    {
+      "date": "DEC 3",
+      "time": "8:30 AM ET",
+      "start_at": "2026-12-03T08:30:00-05:00",
+      "title": "Jobless Claims",
+      "definition": "Counts new weekly unemployment-benefit applications.",
+      "prior": "Prior week claims · Labor Department",
+      "consensus": "",
+      "hot_label": "If claims rise",
+      "cool_label": "If claims fall",
+      "hot": "Layoffs may be increasing.",
+      "cool": "Job losses may remain limited.",
+      "source": "Labor Department release calendar",
+      "href": "https://www.dol.gov/agencies/eta/ui-claims"
+    },
+    {
+      "date": "DEC 3",
+      "time": "10:00 AM ET",
+      "start_at": "2026-12-03T10:00:00-05:00",
+      "title": "ISM Services",
+      "definition": "Survey of activity across service businesses.",
+      "prior": "October services survey · ISM",
+      "consensus": "",
+      "hot_label": "If activity strengthens",
+      "cool_label": "If activity weakens",
+      "hot": "Service demand may stay resilient.",
+      "cool": "The largest sector may be slowing.",
+      "source": "ISM release calendar",
+      "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "date": "DEC 4",
+      "time": "8:30 AM ET",
+      "start_at": "2026-12-04T08:30:00-05:00",
+      "title": "Jobs Report",
+      "definition": "Tracks payrolls, unemployment, and wages.",
+      "prior": "October payrolls rose 165,000 · BLS",
+      "consensus": "",
+      "hot_label": "If hiring is strong",
+      "cool_label": "If hiring is weak",
+      "hot": "Rate expectations may remain elevated.",
+      "cool": "Labor-market concerns may increase.",
+      "source": "BLS release calendar",
+      "href": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    }
+  ],
+  "hero": {
+    "headline": "Tech Stocks Extend Rebound",
+    "summary": "Nasdaq gained 1.4% while declining stocks still outnumbered gainers in the S&P 500.",
+    "lead_asset": "Nasdaq Composite",
+    "lead_bucket": "large_up",
+    "claims": [
+      {
+        "sentence": "Nasdaq gained 1.4% while declining stocks still outnumbered gainers in the S&P 500.",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+        ]
+      }
+    ]
+  }
+}

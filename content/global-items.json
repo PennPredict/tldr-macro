@@ -1,10 +1,66 @@
 [
   {
+    "tag": "Global markets",
+    "qualifies": true,
+    "headline": "Korean Exports Reach a Record",
+    "what": "South Korean exports reached $121.64 billion in November.",
+    "context": "Chip demand helped exports more than double from one year earlier.",
+    "why_it_matters": "Korean trade is a timely signal for global technology demand.",
+    "concept_terms": [
+      "exports",
+      "technology demand"
+    ],
+    "sources": [
+      {
+        "name": "South Korean Trade Ministry",
+        "href": "https://english.motie.go.kr/",
+        "type": "primary"
+      },
+      {
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+        "type": "wire"
+      }
+    ],
+    "developing": false,
+    "as_of": "2026-12-01T15:50:49.000Z",
+    "importance_score": 98,
+    "needs_human_check": false
+  },
+  {
+    "tag": "Global markets",
+    "qualifies": true,
+    "headline": "Chinese Factories Remain in Contraction",
+    "what": "China's manufacturing index rose slightly to 49.4 in November.",
+    "context": "Export demand improved, but domestic orders and construction remained weak.",
+    "why_it_matters": "China's demand affects exporters, commodities, and global growth.",
+    "concept_terms": [
+      "manufacturing index",
+      "domestic demand"
+    ],
+    "sources": [
+      {
+        "name": "National Bureau of Statistics of China",
+        "href": "https://www.stats.gov.cn/english/",
+        "type": "primary"
+      },
+      {
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/china-economy-factory-pmi-exports-21710f07118ff4fbe4eb261eff941948",
+        "type": "wire"
+      }
+    ],
+    "developing": false,
+    "as_of": "2026-12-01T15:50:49.000Z",
+    "importance_score": 94,
+    "needs_human_check": false
+  },
+  {
     "tag": "Trade",
     "qualifies": true,
     "headline": "China Business Risks Widen",
     "what": "U.S. agencies warned companies about six new Chinese decrees.",
-    "context": "The notice cited risks to property, legal compliance, and employee travel.",
+    "context": "The notice cited risks to property, compliance, and employee travel.",
     "why_it_matters": "New restrictions can affect supply chains, investment, and technology trade.",
     "concept_terms": [
       "supply chains",
@@ -23,64 +79,8 @@
       }
     ],
     "developing": true,
-    "as_of": "2026-11-30T16:00:00-05:00",
-    "importance_score": 100,
-    "needs_human_check": false
-  },
-  {
-    "tag": "Global markets",
-    "qualifies": true,
-    "headline": "Korean Shares Rebound Sharply",
-    "what": "South Korea's Kospi rose 6.2% on Monday.",
-    "context": "Reports pointed to efforts to expand a market-stabilization fund.",
-    "why_it_matters": "The chip-heavy index reflects global technology demand and regional risk appetite.",
-    "concept_terms": [
-      "market-stabilization fund",
-      "index"
-    ],
-    "sources": [
-      {
-        "name": "Korea Exchange",
-        "href": "https://global.krx.co.kr/",
-        "type": "primary"
-      },
-      {
-        "name": "The Associated Press",
-        "href": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
-        "type": "wire"
-      }
-    ],
-    "developing": true,
-    "as_of": "2026-11-30T16:00:00-05:00",
-    "importance_score": 94,
-    "needs_human_check": false
-  },
-  {
-    "tag": "Energy",
-    "qualifies": true,
-    "headline": "Brent Oil Turns Lower",
-    "what": "Front-month Brent crude fell 0.9% to $90.84.",
-    "context": "The benchmark remained near the middle of its post-February range.",
-    "why_it_matters": "Energy prices can reach fuel costs, shipping, and inflation.",
-    "concept_terms": [
-      "Brent crude",
-      "inflation"
-    ],
-    "sources": [
-      {
-        "name": "International Energy Agency",
-        "href": "https://www.iea.org/reports/oil-market-report-november-2026",
-        "type": "primary"
-      },
-      {
-        "name": "The Associated Press",
-        "href": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
-        "type": "wire"
-      }
-    ],
-    "developing": false,
-    "as_of": "2026-11-30T16:00:00-05:00",
-    "importance_score": 88,
+    "as_of": "2026-12-01T15:50:49.000Z",
+    "importance_score": 90,
     "needs_human_check": false
   }
 ]

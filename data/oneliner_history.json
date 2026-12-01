@@ -146,5 +146,17 @@
     "template_id": "three-market-plain",
     "lead_item": "stocks",
     "qualifiers": []
+  },
+  {
+    "date": "2026-12-01",
+    "final_sentence": "Shares rose; Treasury yields held steady; crude oil jumped.",
+    "facts": {
+      "stocks": 0.64,
+      "rates_basis_points": -1,
+      "oil": 4.22
+    },
+    "template_id": "three-market-plain",
+    "lead_item": "oil",
+    "qualifiers": []
   }
 ]

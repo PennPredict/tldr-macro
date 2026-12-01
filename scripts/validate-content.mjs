@@ -172,7 +172,8 @@ for(const market of edition.markets){
   if(Math.abs(calculated-market.change_percent)>0.25)failures.push(`${market.name}: displayed change does not match value and prior close`);
   const ageMinutes=(editionReference-new Date(market.fetched_at).getTime())/60000;
   if(ageMinutes<0)failures.push(`${market.name}: fetch time is later than the edition timestamp`);
-  if(ageMinutes>integrity.freshness_minutes)failures.push(`${market.name}: data is ${Math.round(ageMinutes)} minutes older than the edition, beyond ${integrity.freshness_minutes} minutes`);
+  const allowedAge=/weekly/i.test(market.frequency||"")?10080:/daily/i.test(market.frequency||"")?1440:integrity.freshness_minutes;
+  if(ageMinutes>allowedAge)failures.push(`${market.name}: data is ${Math.round(ageMinutes)} minutes older than the edition, beyond ${allowedAge} minutes`);
   if(!Array.isArray(market.sources)||market.sources.length<1||market.sources.length>3)failures.push(`${market.name}: include 1 to 3 sources`);
   if(sentenceCount(market.description.replaceAll("U.S.","US"))>2||wordCount(market.description)>32)failures.push(`${market.name}: snapshot description must be at most 2 sentences and about 30 words`);
   if(gradeLevel(market.description)>8)failures.push(`${market.name}: snapshot description reading grade exceeds 8 (${gradeLevel(market.description)})`);

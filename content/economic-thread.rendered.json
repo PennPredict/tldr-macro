@@ -1,49 +1,72 @@
 {
   "schema_version": 3,
-  "edition_date": "2026-11-30",
-  "reported_node_id": "short-yield",
+  "edition_date": "2026-12-01",
+  "reported_node_id": "strong-data",
   "mobile_order": [
-    "short-yield",
-    "tech-values"
+    "strong-data",
+    "rates-higher",
+    "household-costs"
   ],
   "nodes": [
     {
-      "id": "short-yield",
+      "id": "strong-data",
       "layer": "Fact",
       "type": "FACT",
       "tier": 1,
-      "label": "Short yield rose",
-      "subline": "The two-year Treasury yield reached 4.76%.",
-      "precise": "It was 4.69% late Friday.",
-      "event_time": "2026-11-30T16:00:00-05:00",
-      "reference_period": "November 30, 2026",
-      "source": "U.S. Treasury and AP",
-      "source_url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
+      "label": "Economic data strengthened",
+      "subline": "Factories expanded and job openings rose.",
+      "precise": "ISM registered 55.4; openings reached 7.7 million.",
+      "event_time": "2026-12-01T15:50:49.000Z",
+      "reference_period": "December 1, 2026",
+      "source": "ISM and BLS",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
     },
     {
-      "id": "tech-values",
+      "id": "rates-higher",
+      "layer": "Market response",
+      "type": "FACT",
+      "tier": 1,
+      "label": "Long yields climbed",
+      "subline": "The 10-year Treasury yield moved above 5%.",
+      "precise": "Stronger data and higher oil accompanied the rise.",
+      "event_time": "2026-12-01T15:50:49.000Z",
+      "reference_period": "December 1, 2026",
+      "source": "Cboe and AP",
+      "source_url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+    },
+    {
+      "id": "household-costs",
       "layer": "Possible implication",
       "type": "MECHANISM",
       "tier": 1,
-      "label": "Tech values can reprice",
-      "subline": "Higher rates can reduce the present value of future profits.",
-      "precise": "Company results and risk appetite also affect share prices.",
-      "event_time": "2026-11-30T16:00:00-05:00",
+      "label": "Borrowing can stay costly",
+      "subline": "Higher yields can reach mortgages and business loans.",
+      "precise": "Credit spreads and lender decisions also matter.",
+      "event_time": "2026-12-01T15:50:49.000Z",
       "reference_period": "Current economic relationship",
-      "mechanism_id": "rates-to-valuations",
+      "mechanism_id": "rates-to-borrowing",
       "source": "Federal Reserve",
-      "source_url": "https://www.federalreserve.gov/frrs/guidance/interest-rate-risk-joint-agency-policy-statement.htm"
+      "source_url": "https://www.federalreserve.gov/faqs/why-do-interest-rates-matter.htm"
     }
   ],
   "edges": [
     {
-      "id": "yield-tech",
-      "from": "short-yield",
-      "to": "tech-values",
+      "id": "data-rates",
+      "from": "strong-data",
+      "to": "rates-higher",
       "type": "MECHANISM",
       "tier": 1,
-      "mechanism_id": "rates-to-valuations",
-      "direction": "down"
+      "mechanism_id": "labor-to-fed",
+      "direction": "up"
+    },
+    {
+      "id": "rates-credit",
+      "from": "rates-higher",
+      "to": "household-costs",
+      "type": "MECHANISM",
+      "tier": 1,
+      "mechanism_id": "rates-to-borrowing",
+      "direction": "up"
     }
   ],
   "takeaway": "",

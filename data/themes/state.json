@@ -1,10 +1,21 @@
 {
-  "edition_id": "2026-11-30",
-  "generated_at": "2026-11-30T16:15:00-05:00",
+  "edition_id": "2026-12-01",
+  "generated_at": "2026-12-01T15:50:49.000Z",
   "themes": {
     "inflation-fed": {
-      "last_new_evidence_date": "2026-11-25",
+      "last_new_evidence_date": "2026-12-01",
       "developments": [
+        {
+          "date": "2026-12-01",
+          "headline": "Oil Jump Lifts Bond Yields",
+          "line": "Brent crude rose 3.5% to $93.64.",
+          "source_urls": [
+            "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+            "https://www.cboe.com/us/indices/dashboard/tnx/"
+          ],
+          "origin": "story",
+          "edition_id": "2026-12-01"
+        },
         {
           "date": "2026-11-25",
           "headline": "Core Inflation Accelerates",
@@ -122,8 +133,19 @@
       ]
     },
     "growth-consumers": {
-      "last_new_evidence_date": "2026-11-30",
+      "last_new_evidence_date": "2026-12-01",
       "developments": [
+        {
+          "date": "2026-12-01",
+          "headline": "Factory Activity Beats Forecasts",
+          "line": "The manufacturing index was 55.4.",
+          "source_urls": [
+            "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+            "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+          ],
+          "origin": "story",
+          "edition_id": "2026-12-01"
+        },
         {
           "date": "2026-11-30",
           "headline": "Online Spending Runs Ahead",
@@ -301,8 +323,41 @@
       ]
     },
     "global-geopolitics": {
-      "last_new_evidence_date": "2026-11-30",
+      "last_new_evidence_date": "2026-12-01",
       "developments": [
+        {
+          "date": "2026-12-01",
+          "headline": "China Business Risks Widen",
+          "line": "U.S. agencies warned companies about six new Chinese decrees.",
+          "source_urls": [
+            "https://ustr.gov/sites/default/files/files/Press/Releases/2026/National%20Trade%20Estimate%20Report%202026.pdf",
+            "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-01"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "Chinese Factories Remain in Contraction",
+          "line": "China's manufacturing index rose slightly to 49.4 in November.",
+          "source_urls": [
+            "https://www.stats.gov.cn/english/",
+            "https://apnews.com/article/china-economy-factory-pmi-exports-21710f07118ff4fbe4eb261eff941948"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-01"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "Korean Exports Reach a Record",
+          "line": "South Korean exports reached $121.64 billion in November.",
+          "source_urls": [
+            "https://english.motie.go.kr/",
+            "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-01"
+        },
         {
           "date": "2026-11-30",
           "headline": "Brent Oil Turns Lower",
@@ -489,39 +544,6 @@
           ],
           "origin": "global",
           "edition_id": "2026-11-13"
-        },
-        {
-          "date": "2026-11-12",
-          "headline": "Yen Nears Key Threshold",
-          "line": "The yen traded near 160 per dollar as Japanese officials warned about rapid moves.",
-          "source_urls": [
-            "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20November%2012%2C%202026.pdf",
-            "https://www.boj.or.jp/en/statistics/market/forex/index.htm"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-12"
-        },
-        {
-          "date": "2026-11-12",
-          "headline": "Global Tech Shares Diverge",
-          "line": "Technology shares fell across several Asian markets while European consumer stocks gained.",
-          "source_urls": [
-            "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20November%2012%2C%202026.pdf",
-            "https://apnews.com/article/stock-markets-oil-ai-earnings-nvidia-8bf08407eafe1655ed73112f7494029a"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-12"
-        },
-        {
-          "date": "2026-11-12",
-          "headline": "Iran Tensions Lift Oil",
-          "line": "The U.",
-          "source_urls": [
-            "https://apnews.com/article/stock-markets-oil-ai-earnings-nvidia-8bf08407eafe1655ed73112f7494029a",
-            "https://www.eia.gov/energyexplained/oil-and-petroleum-products/prices-and-outlook.php"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-12"
         }
       ],
       "indicators": []

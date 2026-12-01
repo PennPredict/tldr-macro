@@ -1,20 +1,20 @@
 [
   {
-    "topic_tag": "companies",
+    "topic_tag": "jobs_and_wages",
     "outlook_effect": "reinforces",
-    "assessment": "Technology shares extended a narrow rebound.",
-    "what_to_watch": "Whether market gains broaden beyond large technology companies."
+    "assessment": "Labor demand remained resilient.",
+    "what_to_watch": "Whether payroll growth confirms firm hiring."
   },
   {
-    "topic_tag": "rates",
+    "topic_tag": "growth",
     "outlook_effect": "changes",
-    "assessment": "Short Treasury yields moved higher while long yields held steady.",
-    "what_to_watch": "Whether labor data lifts expected policy rates further."
+    "assessment": "Factory growth exceeded expectations.",
+    "what_to_watch": "Whether services activity also strengthens."
   },
   {
-    "topic_tag": "consumer",
-    "outlook_effect": "reinforces",
-    "assessment": "Online holiday spending ran ahead of Adobe's earlier forecast.",
-    "what_to_watch": "Whether demand holds after peak discounts end."
+    "topic_tag": "oil_and_energy",
+    "outlook_effect": "changes",
+    "assessment": "Oil and long yields rose sharply.",
+    "what_to_watch": "Whether energy costs remain elevated."
   }
 ]

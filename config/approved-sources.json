@@ -44,14 +44,17 @@
     "freddiemac.com",
     "bok.or.kr",
     "broadcom.com",
-    "tse.jus.br"
-    ,"nar.realtor"
-    ,"frbsf.org"
-    ,"cao.go.jp"
-    ,"apec.org"
-    ,"mofa.go.jp"
-    ,"unfccc.int"
-    ,"consilium.europa.eu"
+    "tse.jus.br",
+    "nar.realtor",
+    "frbsf.org",
+    "cao.go.jp",
+    "apec.org",
+    "mofa.go.jp",
+    "unfccc.int",
+    "consilium.europa.eu",
+    "adpemploymentreport.com",
+    "stats.gov.cn",
+    "motie.go.kr"
   ],
   "market_data": [
     "cboe.com",
@@ -65,11 +68,11 @@
     "finra.org",
     "fred.stlouisfed.org",
     "krx.co.kr",
-    "deutsche-boerse.com"
-    ,"ssga.com"
-    ,"uscfinvestments.com"
-    ,"ishares.com"
-    ,"spdrgoldshares.com"
+    "deutsche-boerse.com",
+    "ssga.com",
+    "uscfinvestments.com",
+    "ishares.com",
+    "spdrgoldshares.com"
   ],
   "company_evidence": [
     "news.adobe.com",

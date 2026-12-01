@@ -244,5 +244,20 @@
     "date": "2026-11-30",
     "headline": "Online Spending Runs Ahead",
     "topic_tag": "consumer"
+  },
+  {
+    "date": "2026-12-01",
+    "topic_tag": "jobs_and_wages",
+    "headline": "Job Openings Rise Again"
+  },
+  {
+    "date": "2026-12-01",
+    "topic_tag": "growth",
+    "headline": "Factory Activity Beats Forecasts"
+  },
+  {
+    "date": "2026-12-01",
+    "topic_tag": "oil_and_energy",
+    "headline": "Oil Jump Lifts Bond Yields"
   }
 ]
