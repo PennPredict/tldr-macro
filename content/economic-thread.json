@@ -1,26 +1,12 @@
 {
   "schema_version": 3,
   "edition_date": "2026-12-01",
-  "reported_node_id": "strong-data",
+  "reported_node_id": "rates-higher",
   "mobile_order": [
-    "strong-data",
     "rates-higher",
     "household-costs"
   ],
   "nodes": [
-    {
-      "id": "strong-data",
-      "layer": "Fact",
-      "type": "FACT",
-      "tier": 1,
-      "label": "Economic data strengthened",
-      "subline": "Factories expanded and job openings rose.",
-      "precise": "ISM registered 55.4; openings reached 7.7 million.",
-      "event_time": "2026-12-01T15:50:49.000Z",
-      "reference_period": "December 1, 2026",
-      "source": "ISM and BLS",
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
-    },
     {
       "id": "rates-higher",
       "layer": "Market response",
@@ -50,15 +36,6 @@
     }
   ],
   "edges": [
-    {
-      "id": "data-rates",
-      "from": "strong-data",
-      "to": "rates-higher",
-      "type": "MECHANISM",
-      "tier": 1,
-      "mechanism_id": "labor-to-fed",
-      "direction": "up"
-    },
     {
       "id": "rates-credit",
       "from": "rates-higher",
