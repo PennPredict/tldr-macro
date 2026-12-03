@@ -1,42 +1,42 @@
 [
   {
-    "tag": "Global markets",
+    "tag": "Energy",
     "qualifies": true,
-    "headline": "Korean Exports Reach a Record",
-    "what": "South Korean exports reached $121.64 billion in November.",
-    "context": "Chip demand helped exports more than double from one year earlier.",
-    "why_it_matters": "Korean trade is a timely signal for global technology demand.",
+    "headline": "Gulf Oil Routes Stay Fragile",
+    "what": "Persian Gulf exports remained below prewar levels.",
+    "context": "Protected routes and pipelines kept roughly 13 million daily barrels moving.",
+    "why_it_matters": "Disruptions can reach fuel, shipping, and inflation worldwide.",
     "concept_terms": [
-      "exports",
-      "technology demand"
+      "oil exports",
+      "shipping routes"
     ],
     "sources": [
       {
-        "name": "South Korean Trade Ministry",
-        "href": "https://english.motie.go.kr/",
+        "name": "U.S. Energy Information Administration",
+        "href": "https://www.eia.gov/international/analysis/regions-of-interest/Strait_of_Hormuz",
         "type": "primary"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+        "href": "https://apnews.com/article/iran-war-oil-hormuz-persian-gulf-shipping-a91bc13d2af0266fc0dcfb4344165481",
         "type": "wire"
       }
     ],
-    "developing": false,
-    "as_of": "2026-12-01T15:50:49.000Z",
-    "importance_score": 98,
+    "developing": true,
+    "as_of": "2026-12-02T16:00:00-05:00",
+    "importance_score": 99,
     "needs_human_check": false
   },
   {
-    "tag": "Global markets",
+    "tag": "Trade",
     "qualifies": true,
-    "headline": "Chinese Factories Remain in Contraction",
-    "what": "China's manufacturing index rose slightly to 49.4 in November.",
-    "context": "Export demand improved, but domestic orders and construction remained weak.",
-    "why_it_matters": "China's demand affects exporters, commodities, and global growth.",
+    "headline": "China Deepens North Korea Ties",
+    "what": "China promised broader economic and trade cooperation with North Korea.",
+    "context": "China accounted for 98% of North Korea’s official 2025 trade.",
+    "why_it_matters": "Sanctions and regional security limit the practical economic effect.",
     "concept_terms": [
-      "manufacturing index",
-      "domestic demand"
+      "trade cooperation",
+      "sanctions"
     ],
     "sources": [
       {
@@ -46,41 +46,41 @@
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/china-economy-factory-pmi-exports-21710f07118ff4fbe4eb261eff941948",
-        "type": "wire"
-      }
-    ],
-    "developing": false,
-    "as_of": "2026-12-01T15:50:49.000Z",
-    "importance_score": 94,
-    "needs_human_check": false
-  },
-  {
-    "tag": "Trade",
-    "qualifies": true,
-    "headline": "China Business Risks Widen",
-    "what": "U.S. agencies warned companies about six new Chinese decrees.",
-    "context": "The notice cited risks to property, compliance, and employee travel.",
-    "why_it_matters": "New restrictions can affect supply chains, investment, and technology trade.",
-    "concept_terms": [
-      "supply chains",
-      "technology trade"
-    ],
-    "sources": [
-      {
-        "name": "U.S. Trade Representative",
-        "href": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/National%20Trade%20Estimate%20Report%202026.pdf",
-        "type": "primary"
-      },
-      {
-        "name": "The Associated Press",
-        "href": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0",
+        "href": "https://apnews.com/article/north-korea-china-kim-xi-economy-trump-ffed5d9ba3dd258556719e7c8ae01b73",
         "type": "wire"
       }
     ],
     "developing": true,
-    "as_of": "2026-12-01T15:50:49.000Z",
-    "importance_score": 90,
+    "as_of": "2026-12-02T16:00:00-05:00",
+    "importance_score": 93,
+    "needs_human_check": false
+  },
+  {
+    "tag": "Global markets",
+    "qualifies": true,
+    "headline": "Markets Diverge Across Regions",
+    "what": "France’s CAC 40 gained 1.7%; South Korea’s Kospi added 1.2%.",
+    "context": "Hong Kong’s Hang Seng declined 0.6%.",
+    "why_it_matters": "Mixed regional moves show uneven global risk appetite.",
+    "concept_terms": [
+      "stock index",
+      "risk appetite"
+    ],
+    "sources": [
+      {
+        "name": "Deutsche Börse",
+        "href": "https://live.deutsche-boerse.com/indices/dax",
+        "type": "market_data"
+      },
+      {
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+        "type": "wire"
+      }
+    ],
+    "developing": false,
+    "as_of": "2026-12-02T16:00:00-05:00",
+    "importance_score": 88,
     "needs_human_check": false
   }
 ]

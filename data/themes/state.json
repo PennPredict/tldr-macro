@@ -1,10 +1,21 @@
 {
-  "edition_id": "2026-12-01",
-  "generated_at": "2026-12-01T15:50:49.000Z",
+  "edition_id": "2026-12-02",
+  "generated_at": "2026-12-02T16:00:00-05:00",
   "themes": {
     "inflation-fed": {
-      "last_new_evidence_date": "2026-12-01",
+      "last_new_evidence_date": "2026-12-02",
       "developments": [
+        {
+          "date": "2026-12-02",
+          "headline": "Oil Extends Its Advance",
+          "line": "Brent crude rose 0.6% to $95.33.",
+          "source_urls": [
+            "https://www.eia.gov/petroleum/supply/weekly/",
+            "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          ],
+          "origin": "story",
+          "edition_id": "2026-12-02"
+        },
         {
           "date": "2026-12-01",
           "headline": "Oil Jump Lifts Bond Yields",
@@ -231,8 +242,19 @@
       "indicators": []
     },
     "equities-ai": {
-      "last_new_evidence_date": "2026-11-30",
+      "last_new_evidence_date": "2026-12-02",
       "developments": [
+        {
+          "date": "2026-12-02",
+          "headline": "Most Stocks Rise; Nvidia Falls",
+          "line": "Market breadth improved, but Nvidia fell 3%.",
+          "source_urls": [
+            "https://www.spglobal.com/spdji/en/indices/equity/sp-500/",
+            "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          ],
+          "origin": "story",
+          "edition_id": "2026-12-02"
+        },
         {
           "date": "2026-11-30",
           "headline": "Tech Shares Extend Rebound",
@@ -323,8 +345,41 @@
       ]
     },
     "global-geopolitics": {
-      "last_new_evidence_date": "2026-12-01",
+      "last_new_evidence_date": "2026-12-02",
       "developments": [
+        {
+          "date": "2026-12-02",
+          "headline": "Markets Diverge Across Regions",
+          "line": "France’s CAC 40 gained 1.7%; South Korea’s Kospi added 1.2%.",
+          "source_urls": [
+            "https://live.deutsche-boerse.com/indices/dax",
+            "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-02"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "China Deepens North Korea Ties",
+          "line": "China promised broader economic and trade cooperation with North Korea.",
+          "source_urls": [
+            "https://www.stats.gov.cn/english/",
+            "https://apnews.com/article/north-korea-china-kim-xi-economy-trump-ffed5d9ba3dd258556719e7c8ae01b73"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-02"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "Gulf Oil Routes Stay Fragile",
+          "line": "Persian Gulf exports remained below prewar levels.",
+          "source_urls": [
+            "https://www.eia.gov/international/analysis/regions-of-interest/Strait_of_Hormuz",
+            "https://apnews.com/article/iran-war-oil-hormuz-persian-gulf-shipping-a91bc13d2af0266fc0dcfb4344165481"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-02"
+        },
         {
           "date": "2026-12-01",
           "headline": "China Business Risks Widen",
@@ -511,39 +566,6 @@
           ],
           "origin": "global",
           "edition_id": "2026-11-16"
-        },
-        {
-          "date": "2026-11-13",
-          "headline": "Microsoft Outage Exposes Global Reliance",
-          "line": "A worldwide Microsoft outage disrupted business and government services.",
-          "source_urls": [
-            "https://apnews.com/article/d92547a821930290db2964388016979a",
-            "https://status.cloud.microsoft/"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-13"
-        },
-        {
-          "date": "2026-11-13",
-          "headline": "Yen Crosses 160 Per Dollar",
-          "line": "Japan warned against rapid currency moves as the yen weakened.",
-          "source_urls": [
-            "https://www.boj.or.jp/en/statistics/market/forex/index.htm",
-            "https://www.marketscreener.com/news/japan-s-finance-minister-vows-action-as-yen-breaches-160-threshold-ce785ed9db89f027"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-13"
-        },
-        {
-          "date": "2026-11-13",
-          "headline": "Iran Conflict Keeps Oil Risk Elevated",
-          "line": "Iranian drones and U.",
-          "source_urls": [
-            "https://apnews.com/article/5d73a23b5b8647d2515c35b267b36c08",
-            "https://www.eia.gov/energyexplained/oil-and-petroleum-products/prices-and-outlook.php"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-13"
         }
       ],
       "indicators": []

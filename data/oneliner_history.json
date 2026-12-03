@@ -158,5 +158,17 @@
     "template_id": "three-market-plain",
     "lead_item": "oil",
     "qualifiers": []
+  },
+  {
+    "date": "2026-12-02",
+    "final_sentence": "U.S. stocks held steady; long-term Treasury yields edged up; crude oil climbed.",
+    "facts": {
+      "stocks": -0.03,
+      "rates_basis_points": 2,
+      "oil": 1.1
+    },
+    "template_id": "three-market-plain",
+    "lead_item": "rates",
+    "qualifiers": []
   }
 ]

@@ -1,25 +1,25 @@
 [
   {
-    "topic_tag": "jobs_and_wages",
-    "headline": "Job Openings Rise Again",
+    "topic_tag": "companies",
+    "headline": "Most Stocks Rise; Nvidia Falls",
     "headline_evidence": {
-      "bucket": "jobs_and_wages",
-      "rule": "October openings exceeded September and economists' expectations.",
-      "data": "Openings rose to 7.7 million from 7.5 million."
+      "bucket": "companies",
+      "rule": "Most S&P 500 companies rose while Nvidia pulled headline indexes lower.",
+      "data": "Nvidia fell 3%; the S&P 500 slipped less than 0.1%."
     },
-    "commentary": "Job openings rose to 7.7 million, the most since May 2024. Quits also declined.",
+    "commentary": "Market breadth improved, but Nvidia fell 3%. Its size kept the S&P 500 nearly flat.",
     "defines": [
       {
-        "term": "job openings",
-        "definition": "Positions employers are actively trying to fill.",
-        "used_by_and_why": "Openings help show demand for workers."
+        "term": "market breadth",
+        "definition": "How many stocks rise compared with those falling.",
+        "used_by_and_why": "Breadth shows whether gains extend beyond the largest companies."
       }
     ],
     "explains": [
       {
-        "anchor_text": "Quits also declined",
-        "why": "Fewer voluntary departures can signal weaker worker confidence.",
-        "other_reading": "Layoffs declined during October."
+        "anchor_text": "market breadth",
+        "why": "Breadth shows whether gains extend beyond the largest companies.",
+        "other_reading": "Nvidia fell 3%; the S&P 500 slipped less than 0.1%."
       }
     ],
     "visual": null,
@@ -33,192 +33,209 @@
     "views": [
       {
         "view_id": "household",
-        "body": "Openings increased, but fewer workers voluntarily left jobs. Bargaining confidence may remain restrained.",
-        "keep_wondering": "Will Friday's jobs report confirm steady demand?",
+        "body": "Broad gains can support diversified retirement accounts. Concentrated indexes may tell a narrower story.",
+        "keep_wondering": "Will breadth remain positive?",
         "claims": [
           {
-            "sentence_id": "jobs_and_wages-household-1",
+            "sentence_id": "companies-household-1",
             "type": "fact",
-            "evidence": "https://www.bls.gov/news.release/jolts.nr0.htm"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           },
           {
-            "sentence_id": "jobs_and_wages-household-2",
+            "sentence_id": "companies-household-2",
             "type": "mechanism",
-            "evidence": "https://www.bls.gov/news.release/jolts.nr0.htm"
-          }
-        ]
-      },
-      {
-        "view_id": "policy",
-        "body": "Labor demand remained resilient. The Federal Reserve meets next week.",
-        "keep_wondering": "Will payroll growth reinforce the stronger signal?",
-        "claims": [
-          {
-            "sentence_id": "jobs_and_wages-policy-1",
-            "type": "fact",
-            "evidence": "https://www.bls.gov/news.release/jolts.nr0.htm"
-          },
-          {
-            "sentence_id": "jobs_and_wages-policy-2",
-            "type": "mechanism",
-            "evidence": "https://www.bls.gov/news.release/jolts.nr0.htm"
-          }
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "name": "Bureau of Labor Statistics",
-        "href": "https://www.bls.gov/news.release/jolts.nr0.htm"
-      },
-      {
-        "name": "The Associated Press",
-        "href": "https://apnews.com/article/job-openings-employment-layoffs-economy-f19b7adb0a9baabfa7a349a5421f40bc"
-      }
-    ],
-    "data_note": "Openings rose to 7.7 million from 7.5 million.",
-    "claims": [
-      {
-        "sentence_id": "jobs_and_wages-commentary-1",
-        "type": "fact",
-        "evidence": "https://www.bls.gov/news.release/jolts.nr0.htm"
-      },
-      {
-        "sentence_id": "jobs_and_wages-commentary-2",
-        "type": "mechanism",
-        "evidence": "https://www.bls.gov/news.release/jolts.nr0.htm"
-      }
-    ]
-  },
-  {
-    "topic_tag": "growth",
-    "headline": "Factory Activity Beats Forecasts",
-    "headline_evidence": {
-      "bucket": "growth",
-      "rule": "November manufacturing growth exceeded economists' expectations.",
-      "data": "ISM manufacturing registered 55.4 versus 55.0 expected."
-    },
-    "commentary": "The manufacturing index was 55.4. It showed factory growth.",
-    "defines": [
-      {
-        "term": "manufacturing index",
-        "definition": "A survey tracking factory orders, production, employment, and deliveries.",
-        "used_by_and_why": "Readings above 50 generally indicate expansion."
-      }
-    ],
-    "explains": [
-      {
-        "anchor_text": "factory growth",
-        "why": "Firm demand can support output while keeping costs high.",
-        "other_reading": "The prices-paid index remained elevated."
-      }
-    ],
-    "visual": null,
-    "visual_gate": {
-      "passed": false,
-      "failures": [
-        "Verified text is clearer than a compact visual."
-      ],
-      "needs_human_check": false
-    },
-    "views": [
-      {
-        "view_id": "household",
-        "body": "Factory growth can support jobs. Persistent input costs can reach retail prices.",
-        "keep_wondering": "Will stronger output raise consumer prices?",
-        "claims": [
-          {
-            "sentence_id": "growth-household-1",
-            "type": "fact",
-            "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
-          },
-          {
-            "sentence_id": "growth-household-2",
-            "type": "mechanism",
-            "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           }
         ]
       },
       {
         "view_id": "business",
-        "body": "Orders and production remained expansionary. Input costs stayed elevated.",
-        "keep_wondering": "Can firms absorb higher costs?",
+        "body": "Most shares rose while a large technology company declined. Leadership broadened during the session.",
+        "keep_wondering": "Will technology regain leadership?",
         "claims": [
           {
-            "sentence_id": "growth-business-1",
+            "sentence_id": "companies-business-1",
             "type": "fact",
-            "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           },
           {
-            "sentence_id": "growth-business-2",
+            "sentence_id": "companies-business-2",
             "type": "mechanism",
-            "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           }
         ]
       },
       {
         "view_id": "policy",
-        "body": "Factory activity remained resilient. Policymakers may have less urgency to lower rates.",
-        "keep_wondering": "Will services data show similar strength?",
+        "body": "The move reflected company performance. No new economic policy drove the split.",
+        "keep_wondering": "Will broader indexes keep outperforming?",
         "claims": [
           {
-            "sentence_id": "growth-policy-1",
+            "sentence_id": "companies-policy-1",
             "type": "fact",
-            "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           },
           {
-            "sentence_id": "growth-policy-2",
+            "sentence_id": "companies-policy-2",
             "type": "mechanism",
-            "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           }
         ]
       }
     ],
     "sources": [
       {
-        "name": "Institute for Supply Management",
-        "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+        "name": "S&P Dow Jones Indices",
+        "href": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
       }
     ],
-    "data_note": "ISM manufacturing registered 55.4 versus 55.0 expected.",
+    "data_note": "Nvidia fell 3%; the S&P 500 slipped less than 0.1%.",
     "claims": [
       {
-        "sentence_id": "growth-commentary-1",
+        "sentence_id": "companies-commentary-1",
         "type": "fact",
-        "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+        "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
       },
       {
-        "sentence_id": "growth-commentary-2",
+        "sentence_id": "companies-commentary-2",
         "type": "mechanism",
-        "evidence": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/"
+        "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+      }
+    ]
+  },
+  {
+    "topic_tag": "interest_rates_and_yields",
+    "headline": "Long-Term Yield Edges Higher",
+    "headline_evidence": {
+      "bucket": "interest_rates_and_yields",
+      "rule": "The 10-year Treasury yield rose from Tuesday’s close.",
+      "data": "The 10-year yield increased to 5.08% from 5.06%."
+    },
+    "commentary": "The Treasury yield reached 5.08%. Higher yields can keep borrowing expensive.",
+    "defines": [
+      {
+        "term": "Treasury yield",
+        "definition": "The return implied by the price of U.S. government debt.",
+        "used_by_and_why": "It influences mortgages, corporate loans, and asset valuations."
+      }
+    ],
+    "explains": [
+      {
+        "anchor_text": "Treasury yield",
+        "why": "It influences mortgages, corporate loans, and asset valuations.",
+        "other_reading": "The 10-year yield increased to 5.08% from 5.06%."
+      }
+    ],
+    "visual": null,
+    "visual_gate": {
+      "passed": false,
+      "failures": [
+        "Verified text is clearer than a compact visual."
+      ],
+      "needs_human_check": false
+    },
+    "views": [
+      {
+        "view_id": "business",
+        "body": "Higher long-term yields can raise financing costs. Investment decisions may become harder.",
+        "keep_wondering": "Will yields stay above 5%?",
+        "claims": [
+          {
+            "sentence_id": "interest_rates_and_yields-business-1",
+            "type": "fact",
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          },
+          {
+            "sentence_id": "interest_rates_and_yields-business-2",
+            "type": "mechanism",
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          }
+        ]
+      },
+      {
+        "view_id": "policy",
+        "body": "Long yields remained elevated. Friday’s jobs report could change rate expectations.",
+        "keep_wondering": "Will labor data change rate expectations?",
+        "claims": [
+          {
+            "sentence_id": "interest_rates_and_yields-policy-1",
+            "type": "fact",
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          },
+          {
+            "sentence_id": "interest_rates_and_yields-policy-2",
+            "type": "mechanism",
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          }
+        ]
+      },
+      {
+        "view_id": "dealer",
+        "body": "Bond prices fell as yields increased. Demand at current levels remains important.",
+        "keep_wondering": "Will buyers return above 5%?",
+        "claims": [
+          {
+            "sentence_id": "interest_rates_and_yields-dealer-1",
+            "type": "fact",
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          },
+          {
+            "sentence_id": "interest_rates_and_yields-dealer-2",
+            "type": "mechanism",
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Cboe",
+        "href": "https://www.cboe.com/us/indices/dashboard/tnx/"
+      },
+      {
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+      }
+    ],
+    "data_note": "The 10-year yield increased to 5.08% from 5.06%.",
+    "claims": [
+      {
+        "sentence_id": "interest_rates_and_yields-commentary-1",
+        "type": "fact",
+        "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+      },
+      {
+        "sentence_id": "interest_rates_and_yields-commentary-2",
+        "type": "mechanism",
+        "evidence": "https://www.cboe.com/us/indices/dashboard/tnx/"
       }
     ]
   },
   {
     "topic_tag": "oil_and_energy",
-    "headline": "Oil Jump Lifts Bond Yields",
+    "headline": "Oil Extends Its Advance",
     "headline_evidence": {
       "bucket": "oil_and_energy",
-      "rule": "Brent and Treasury yields rose together after stronger data.",
-      "data": "Brent rose 3.5% to $93.64; the 10-year yield reached 5.03%."
+      "rule": "Brent crude increased for a second session as supply risks persisted.",
+      "data": "Brent rose 0.6% to $95.33 per barrel."
     },
-    "commentary": "Brent crude rose 3.5% to $93.64. Higher energy costs and strong data lifted bond yields.",
+    "commentary": "Brent crude rose 0.6% to $95.33. Gulf supply routes remained vulnerable.",
     "defines": [
       {
-        "term": "bond yields",
-        "definition": "The annual returns implied by bond prices.",
-        "used_by_and_why": "Yields influence borrowing costs across the economy."
+        "term": "Brent crude",
+        "definition": "A global benchmark price for oil delivered from the North Sea.",
+        "used_by_and_why": "It influences fuel, shipping, and production costs."
       }
     ],
     "explains": [
       {
-        "anchor_text": "lifted bond yields",
-        "why": "Energy costs can raise inflation and reduce expectations for rate cuts.",
-        "other_reading": "The 10-year Treasury yield reached 5.03%."
+        "anchor_text": "Brent crude",
+        "why": "It influences fuel, shipping, and production costs.",
+        "other_reading": "Brent rose 0.6% to $95.33 per barrel."
       }
     ],
     "visual": null,
@@ -232,77 +249,77 @@
     "views": [
       {
         "view_id": "household",
-        "body": "Higher oil can raise fuel and shipping costs. Rising yields can lift loan costs.",
-        "keep_wondering": "Will oil remain above $90?",
+        "body": "Higher oil can raise fuel and delivery costs. Effects depend on persistence.",
+        "keep_wondering": "Will oil remain above $95?",
         "claims": [
           {
             "sentence_id": "oil_and_energy-household-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           },
           {
             "sentence_id": "oil_and_energy-household-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           }
         ]
       },
       {
         "view_id": "business",
-        "body": "Energy and financing costs increased together. Both can strain operating budgets.",
-        "keep_wondering": "Will firms pass costs to customers?",
+        "body": "Energy and shipping costs stayed elevated. Margins may face pressure.",
+        "keep_wondering": "Can firms absorb higher costs?",
         "claims": [
           {
             "sentence_id": "oil_and_energy-business-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           },
           {
             "sentence_id": "oil_and_energy-business-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           }
         ]
       },
       {
         "view_id": "global",
-        "body": "Supply risks kept oil volatile. Strong U.S. data supported the dollar and yields.",
-        "keep_wondering": "Will producers clarify 2027 supply plans?",
+        "body": "Gulf exports continued. Key routes remained vulnerable.",
+        "keep_wondering": "Will supply disruptions intensify?",
         "claims": [
           {
             "sentence_id": "oil_and_energy-global-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           },
           {
             "sentence_id": "oil_and_energy-global-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
           }
         ]
       }
     ],
     "sources": [
       {
-        "name": "The Associated Press",
-        "href": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+        "name": "U.S. Energy Information Administration",
+        "href": "https://www.eia.gov/petroleum/supply/weekly/"
       },
       {
-        "name": "Cboe",
-        "href": "https://www.cboe.com/us/indices/dashboard/tnx/"
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
       }
     ],
-    "data_note": "Brent rose 3.5% to $93.64; the 10-year yield reached 5.03%.",
+    "data_note": "Brent rose 0.6% to $95.33 per barrel.",
     "claims": [
       {
         "sentence_id": "oil_and_energy-commentary-1",
         "type": "fact",
-        "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+        "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
       },
       {
         "sentence_id": "oil_and_energy-commentary-2",
         "type": "mechanism",
-        "evidence": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+        "evidence": "https://www.eia.gov/petroleum/supply/weekly/"
       }
     ]
   }

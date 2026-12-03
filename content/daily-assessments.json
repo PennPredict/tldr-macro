@@ -1,20 +1,20 @@
 [
   {
-    "topic_tag": "jobs_and_wages",
+    "topic_tag": "companies",
     "outlook_effect": "reinforces",
-    "assessment": "Labor demand remained resilient.",
-    "what_to_watch": "Whether payroll growth confirms firm hiring."
+    "assessment": "Market leadership remained uneven.",
+    "what_to_watch": "Whether broader gains continue."
   },
   {
-    "topic_tag": "growth",
-    "outlook_effect": "changes",
-    "assessment": "Factory growth exceeded expectations.",
-    "what_to_watch": "Whether services activity also strengthens."
+    "topic_tag": "interest_rates_and_yields",
+    "outlook_effect": "reinforces",
+    "assessment": "Long-term borrowing costs stayed elevated.",
+    "what_to_watch": "Whether jobs data lifts yields."
   },
   {
     "topic_tag": "oil_and_energy",
-    "outlook_effect": "changes",
-    "assessment": "Oil and long yields rose sharply.",
-    "what_to_watch": "Whether energy costs remain elevated."
+    "outlook_effect": "reinforces",
+    "assessment": "Oil supply risks remained high.",
+    "what_to_watch": "Whether Gulf exports stay stable."
   }
 ]

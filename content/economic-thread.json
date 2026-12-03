@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "edition_date": "2026-12-01",
+  "edition_date": "2026-12-02",
   "reported_node_id": "rates-higher",
   "mobile_order": [
     "rates-higher",
@@ -12,13 +12,13 @@
       "layer": "Market response",
       "type": "FACT",
       "tier": 1,
-      "label": "Long yields climbed",
-      "subline": "The 10-year Treasury yield moved above 5%.",
-      "precise": "Stronger data and higher oil accompanied the rise.",
-      "event_time": "2026-12-01T15:50:49.000Z",
-      "reference_period": "December 1, 2026",
+      "label": "Long yields stayed high",
+      "subline": "The 10-year Treasury yield reached 5.08%.",
+      "precise": "The yield rose two basis points Wednesday.",
+      "event_time": "2026-12-02T16:00:00-05:00",
+      "reference_period": "December 2, 2026",
       "source": "Cboe and AP",
-      "source_url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+      "source_url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
     },
     {
       "id": "household-costs",
@@ -28,7 +28,7 @@
       "label": "Borrowing can stay costly",
       "subline": "Higher yields can reach mortgages and business loans.",
       "precise": "Credit spreads and lender decisions also matter.",
-      "event_time": "2026-12-01T15:50:49.000Z",
+      "event_time": "2026-12-02T16:00:00-05:00",
       "reference_period": "Current economic relationship",
       "mechanism_id": "rates-to-borrowing",
       "source": "Federal Reserve",
