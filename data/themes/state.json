@@ -1,6 +1,6 @@
 {
-  "edition_id": "2026-12-02",
-  "generated_at": "2026-12-02T16:00:00-05:00",
+  "edition_id": "2026-12-04",
+  "generated_at": "2026-12-04T15:41:15-05:00",
   "themes": {
     "inflation-fed": {
       "last_new_evidence_date": "2026-12-02",
@@ -144,8 +144,19 @@
       ]
     },
     "growth-consumers": {
-      "last_new_evidence_date": "2026-12-01",
+      "last_new_evidence_date": "2026-12-04",
       "developments": [
+        {
+          "date": "2026-12-04",
+          "headline": "Consumer Sentiment Improves",
+          "line": "Consumer sentiment rose to 55.7.",
+          "source_urls": [
+            "https://data.sca.isr.umich.edu/",
+            "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+          ],
+          "origin": "story",
+          "edition_id": "2026-12-04"
+        },
         {
           "date": "2026-12-01",
           "headline": "Factory Activity Beats Forecasts",
@@ -242,8 +253,19 @@
       "indicators": []
     },
     "equities-ai": {
-      "last_new_evidence_date": "2026-12-02",
+      "last_new_evidence_date": "2026-12-04",
       "developments": [
+        {
+          "date": "2026-12-04",
+          "headline": "AI Shares Lead Market Decline",
+          "line": "AI-linked stocks fell as concerns resurfaced.",
+          "source_urls": [
+            "https://www.spglobal.com/spdji/en/indices/equity/sp-500/",
+            "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+          ],
+          "origin": "story",
+          "edition_id": "2026-12-04"
+        },
         {
           "date": "2026-12-02",
           "headline": "Most Stocks Rise; Nvidia Falls",
@@ -345,8 +367,41 @@
       ]
     },
     "global-geopolitics": {
-      "last_new_evidence_date": "2026-12-02",
+      "last_new_evidence_date": "2026-12-04",
       "developments": [
+        {
+          "date": "2026-12-04",
+          "headline": "Asian Tech Markets Retreat",
+          "line": "Asian indexes posted the day’s sharpest losses as technology shares fell.",
+          "source_urls": [
+            "https://global.krx.co.kr/",
+            "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-04"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "Mercosur Trade Unity Fractures",
+          "line": "Brazil said it would pursue trade deals outside the bloc’s joint rules.",
+          "source_urls": [
+            "https://www.wto.org/english/tratop_e/region_e/region_e.htm",
+            "https://apnews.com/article/415b93747a932f6a04d374b5fcfb9491"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-04"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "Europe Targets Russia’s Shadow Fleet",
+          "line": "European diplomats agreed to increase interceptions of sanctions-evading oil vessels.",
+          "source_urls": [
+            "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/",
+            "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
+          ],
+          "origin": "global",
+          "edition_id": "2026-12-04"
+        },
         {
           "date": "2026-12-02",
           "headline": "Markets Diverge Across Regions",
@@ -533,39 +588,6 @@
           ],
           "origin": "global",
           "edition_id": "2026-11-17"
-        },
-        {
-          "date": "2026-11-16",
-          "headline": "Ukraine Strikes Target Russian Refineries",
-          "line": "Russia reported intercepting more than 1,300 Ukrainian drones.",
-          "source_urls": [
-            "https://apnews.com/article/242cb3fd47fc79293cf264c321b93800",
-            "https://www.eia.gov/international/content/analysis/countries_long/Russia/"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-16"
-        },
-        {
-          "date": "2026-11-16",
-          "headline": "APEC Talks Put Trade in Focus",
-          "line": "Asia-Pacific leaders will meet in Shenzhen this week.",
-          "source_urls": [
-            "https://www.apec.org/press/news-releases/2026/apec-advances-trade--ai-cooperation-ahead-of-leaders--week",
-            "https://apnews.com/article/ffc5e5a2d384f00960034ec10087502e"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-16"
-        },
-        {
-          "date": "2026-11-16",
-          "headline": "Japan Economy Contracts Slightly",
-          "line": "Japan’s economy shrank at a 0.",
-          "source_urls": [
-            "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263/pdf/gaiyou2631_e.pdf",
-            "https://apnews.com/article/japan-economy-growth-oil-energy-inflation-263988f2ec1894d3bf88522fd12500a6"
-          ],
-          "origin": "global",
-          "edition_id": "2026-11-16"
         }
       ],
       "indicators": []

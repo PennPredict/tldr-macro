@@ -82,5 +82,12 @@
     "reason": "The checked template resembles an earlier edition, while Tuesday's stock gain, latest official daily yield, and live oil jump are separately verified and labeled.",
     "evidence_url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
     "expires_at": "2026-12-01T23:59:00-05:00"
+  },
+  {
+    "id": "summary-similarity-2026-12-04",
+    "owner": "TL;DR Macro editorial",
+    "reason": "The checked template resembles December 2, while Friday’s stock decline, yield decline, and oil decline are separately verified.",
+    "evidence_url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+    "expires_at": "2026-12-04T23:59:00-05:00"
   }
 ]

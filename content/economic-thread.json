@@ -1,34 +1,34 @@
 {
   "schema_version": 3,
-  "edition_date": "2026-12-02",
-  "reported_node_id": "rates-higher",
+  "edition_date": "2026-12-04",
+  "reported_node_id": "yields-lower",
   "mobile_order": [
-    "rates-higher",
-    "household-costs"
+    "yields-lower",
+    "borrowing-eases"
   ],
   "nodes": [
     {
-      "id": "rates-higher",
+      "id": "yields-lower",
       "layer": "Market response",
       "type": "FACT",
       "tier": 1,
-      "label": "Long yields stayed high",
-      "subline": "The 10-year Treasury yield reached 5.08%.",
-      "precise": "The yield rose two basis points Wednesday.",
-      "event_time": "2026-12-02T16:00:00-05:00",
-      "reference_period": "December 2, 2026",
+      "label": "Long yields fell",
+      "subline": "The 10-year Treasury yield dropped near 5.02%.",
+      "precise": "Weak payroll data accompanied the decline.",
+      "event_time": "2026-12-04T15:41:15-05:00",
+      "reference_period": "December 4, 2026",
       "source": "Cboe and AP",
-      "source_url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+      "source_url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
     },
     {
-      "id": "household-costs",
+      "id": "borrowing-eases",
       "layer": "Possible implication",
       "type": "MECHANISM",
       "tier": 1,
-      "label": "Borrowing can stay costly",
-      "subline": "Higher yields can reach mortgages and business loans.",
+      "label": "Loan costs could soften",
+      "subline": "Lower yields can reach mortgages and business loans.",
       "precise": "Credit spreads and lender decisions also matter.",
-      "event_time": "2026-12-02T16:00:00-05:00",
+      "event_time": "2026-12-04T15:41:15-05:00",
       "reference_period": "Current economic relationship",
       "mechanism_id": "rates-to-borrowing",
       "source": "Federal Reserve",
@@ -38,8 +38,8 @@
   "edges": [
     {
       "id": "rates-credit",
-      "from": "rates-higher",
-      "to": "household-costs",
+      "from": "yields-lower",
+      "to": "borrowing-eases",
       "type": "MECHANISM",
       "tier": 1,
       "mechanism_id": "rates-to-borrowing",

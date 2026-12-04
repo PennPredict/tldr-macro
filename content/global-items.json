@@ -2,85 +2,85 @@
   {
     "tag": "Energy",
     "qualifies": true,
-    "headline": "Gulf Oil Routes Stay Fragile",
-    "what": "Persian Gulf exports remained below prewar levels.",
-    "context": "Protected routes and pipelines kept roughly 13 million daily barrels moving.",
-    "why_it_matters": "Disruptions can reach fuel, shipping, and inflation worldwide.",
+    "headline": "Europe Targets Russia’s Shadow Fleet",
+    "what": "European diplomats agreed to increase interceptions of sanctions-evading oil vessels.",
+    "context": "The fleet helps Russia keep oil revenue flowing.",
+    "why_it_matters": "Stricter enforcement could affect oil supply, shipping, and insurance costs.",
     "concept_terms": [
-      "oil exports",
-      "shipping routes"
+      "shadow fleet",
+      "sanctions"
     ],
     "sources": [
       {
-        "name": "U.S. Energy Information Administration",
-        "href": "https://www.eia.gov/international/analysis/regions-of-interest/Strait_of_Hormuz",
+        "name": "Council of the European Union",
+        "href": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/",
         "type": "primary"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/iran-war-oil-hormuz-persian-gulf-shipping-a91bc13d2af0266fc0dcfb4344165481",
+        "href": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52",
         "type": "wire"
       }
     ],
     "developing": true,
-    "as_of": "2026-12-02T16:00:00-05:00",
-    "importance_score": 99,
+    "as_of": "2026-12-04T15:41:15-05:00",
+    "importance_score": 98,
     "needs_human_check": false
   },
   {
     "tag": "Trade",
     "qualifies": true,
-    "headline": "China Deepens North Korea Ties",
-    "what": "China promised broader economic and trade cooperation with North Korea.",
-    "context": "China accounted for 98% of North Korea’s official 2025 trade.",
-    "why_it_matters": "Sanctions and regional security limit the practical economic effect.",
+    "headline": "Mercosur Trade Unity Fractures",
+    "what": "Brazil said it would pursue trade deals outside the bloc’s joint rules.",
+    "context": "Argentina and Uruguay already sought independent agreements.",
+    "why_it_matters": "The split could reshape trade across South America and Europe.",
     "concept_terms": [
-      "trade cooperation",
-      "sanctions"
+      "trade bloc",
+      "tariffs"
     ],
     "sources": [
       {
-        "name": "National Bureau of Statistics of China",
-        "href": "https://www.stats.gov.cn/english/",
+        "name": "World Trade Organization",
+        "href": "https://www.wto.org/english/tratop_e/region_e/region_e.htm",
         "type": "primary"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/north-korea-china-kim-xi-economy-trump-ffed5d9ba3dd258556719e7c8ae01b73",
+        "href": "https://apnews.com/article/415b93747a932f6a04d374b5fcfb9491",
         "type": "wire"
       }
     ],
     "developing": true,
-    "as_of": "2026-12-02T16:00:00-05:00",
-    "importance_score": 93,
+    "as_of": "2026-12-04T15:41:15-05:00",
+    "importance_score": 94,
     "needs_human_check": false
   },
   {
     "tag": "Global markets",
     "qualifies": true,
-    "headline": "Markets Diverge Across Regions",
-    "what": "France’s CAC 40 gained 1.7%; South Korea’s Kospi added 1.2%.",
-    "context": "Hong Kong’s Hang Seng declined 0.6%.",
-    "why_it_matters": "Mixed regional moves show uneven global risk appetite.",
+    "headline": "Asian Tech Markets Retreat",
+    "what": "Asian indexes posted the day’s sharpest losses as technology shares fell.",
+    "context": "The region has heavier exposure to chip and AI companies.",
+    "why_it_matters": "Global technology weakness can affect U.S. suppliers and investor confidence.",
     "concept_terms": [
       "stock index",
-      "risk appetite"
+      "technology shares"
     ],
     "sources": [
       {
-        "name": "Deutsche Börse",
-        "href": "https://live.deutsche-boerse.com/indices/dax",
+        "name": "Korea Exchange",
+        "href": "https://global.krx.co.kr/",
         "type": "market_data"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+        "href": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
         "type": "wire"
       }
     ],
     "developing": false,
-    "as_of": "2026-12-02T16:00:00-05:00",
-    "importance_score": 88,
+    "as_of": "2026-12-04T15:41:15-05:00",
+    "importance_score": 90,
     "needs_human_check": false
   }
 ]

@@ -170,5 +170,17 @@
     "template_id": "three-market-plain",
     "lead_item": "rates",
     "qualifiers": []
+  },
+  {
+    "date": "2026-12-04",
+    "final_sentence": "U.S. stocks dropped; long-term Treasury yields held steady; crude oil declined.",
+    "facts": {
+      "stocks": -1.5733650802240362,
+      "rates_basis_points": 0,
+      "oil": -1.2351778656126413
+    },
+    "template_id": "three-market-plain",
+    "lead_item": "stocks",
+    "qualifiers": []
   }
 ]

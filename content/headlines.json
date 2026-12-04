@@ -1,25 +1,25 @@
 [
   {
-    "topic_tag": "companies",
-    "headline": "Most Stocks Rise; Nvidia Falls",
+    "topic_tag": "jobs_and_wages",
+    "headline": "Payrolls Unexpectedly Contract",
     "headline_evidence": {
-      "bucket": "companies",
-      "rule": "Most S&P 500 companies rose while Nvidia pulled headline indexes lower.",
-      "data": "Nvidia fell 3%; the S&P 500 slipped less than 0.1%."
+      "bucket": "jobs_and_wages",
+      "rule": "November payrolls fell instead of increasing.",
+      "data": "Payrolls declined 6,000; unemployment edged down to 4.0%."
     },
-    "commentary": "Market breadth improved, but Nvidia fell 3%. Its size kept the S&P 500 nearly flat.",
+    "commentary": "Payrolls fell 6,000 in November. Downward revisions removed 78,000 jobs from prior months.",
     "defines": [
       {
-        "term": "market breadth",
-        "definition": "How many stocks rise compared with those falling.",
-        "used_by_and_why": "Breadth shows whether gains extend beyond the largest companies."
+        "term": "payrolls",
+        "definition": "Jobs reported by employers, excluding farms and some household work.",
+        "used_by_and_why": "Payrolls show how quickly employers are adding workers."
       }
     ],
     "explains": [
       {
-        "anchor_text": "market breadth",
-        "why": "Breadth shows whether gains extend beyond the largest companies.",
-        "other_reading": "Nvidia fell 3%; the S&P 500 slipped less than 0.1%."
+        "anchor_text": "payrolls",
+        "why": "Payrolls show how quickly employers are adding workers.",
+        "other_reading": "Payrolls declined 6,000; unemployment edged down to 4.0%."
       }
     ],
     "visual": null,
@@ -33,52 +33,143 @@
     "views": [
       {
         "view_id": "household",
-        "body": "Broad gains can support diversified retirement accounts. Concentrated indexes may tell a narrower story.",
-        "keep_wondering": "Will breadth remain positive?",
+        "body": "Hiring stalled while unemployment changed little. Job searches may become harder.",
+        "keep_wondering": "Will December hiring recover?",
         "claims": [
           {
-            "sentence_id": "companies-household-1",
+            "sentence_id": "jobs_and_wages-household-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://www.bls.gov/news.release/empsit.nr0.htm"
           },
           {
-            "sentence_id": "companies-household-2",
+            "sentence_id": "jobs_and_wages-household-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          }
-        ]
-      },
-      {
-        "view_id": "business",
-        "body": "Most shares rose while a large technology company declined. Leadership broadened during the session.",
-        "keep_wondering": "Will technology regain leadership?",
-        "claims": [
-          {
-            "sentence_id": "companies-business-1",
-            "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          },
-          {
-            "sentence_id": "companies-business-2",
-            "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://www.bls.gov/news.release/empsit.nr0.htm"
           }
         ]
       },
       {
         "view_id": "policy",
-        "body": "The move reflected company performance. No new economic policy drove the split.",
-        "keep_wondering": "Will broader indexes keep outperforming?",
+        "body": "The labor report was weaker than expected. The Federal Reserve meets Wednesday.",
+        "keep_wondering": "Will policymakers still raise rates?",
+        "claims": [
+          {
+            "sentence_id": "jobs_and_wages-policy-1",
+            "type": "fact",
+            "evidence": "https://www.bls.gov/news.release/empsit.nr0.htm"
+          },
+          {
+            "sentence_id": "jobs_and_wages-policy-2",
+            "type": "mechanism",
+            "evidence": "https://www.bls.gov/news.release/empsit.nr0.htm"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Bureau of Labor Statistics",
+        "href": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+        "name": "The Associated Press",
+        "href": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+      }
+    ],
+    "data_note": "Payrolls declined 6,000; unemployment edged down to 4.0%.",
+    "claims": [
+      {
+        "sentence_id": "jobs_and_wages-commentary-1",
+        "type": "fact",
+        "evidence": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+        "sentence_id": "jobs_and_wages-commentary-2",
+        "type": "mechanism",
+        "evidence": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      }
+    ]
+  },
+  {
+    "topic_tag": "companies",
+    "headline": "AI Shares Lead Market Decline",
+    "headline_evidence": {
+      "bucket": "companies",
+      "rule": "Nvidia and other AI-linked stocks fell more than broad indexes.",
+      "data": "Nvidia fell 7.3%; the Nasdaq lost roughly 2.6% by midafternoon."
+    },
+    "commentary": "AI-linked stocks fell as concerns resurfaced. Nvidia lost 7.3% and pulled broad indexes lower.",
+    "defines": [
+      {
+        "term": "AI-linked stocks",
+        "definition": "Shares of companies tied to artificial-intelligence spending and demand.",
+        "used_by_and_why": "Their large index weights can move broad market measures."
+      }
+    ],
+    "explains": [
+      {
+        "anchor_text": "AI-linked stocks",
+        "why": "Their large index weights can move broad market measures.",
+        "other_reading": "Nvidia fell 7.3%; the Nasdaq lost roughly 2.6% by midafternoon."
+      }
+    ],
+    "visual": null,
+    "visual_gate": {
+      "passed": false,
+      "failures": [
+        "Verified text is clearer than a compact visual."
+      ],
+      "needs_human_check": false
+    },
+    "views": [
+      {
+        "view_id": "household",
+        "body": "Large technology holdings can sway retirement funds. Diversified indexes still spread risk.",
+        "keep_wondering": "Will losses broaden beyond technology?",
+        "claims": [
+          {
+            "sentence_id": "companies-household-1",
+            "type": "fact",
+            "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+          },
+          {
+            "sentence_id": "companies-household-2",
+            "type": "mechanism",
+            "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+          }
+        ]
+      },
+      {
+        "view_id": "business",
+        "body": "AI spending concerns hit chip companies. Capital plans remain under scrutiny.",
+        "keep_wondering": "Will demand forecasts weaken?",
+        "claims": [
+          {
+            "sentence_id": "companies-business-1",
+            "type": "fact",
+            "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+          },
+          {
+            "sentence_id": "companies-business-2",
+            "type": "mechanism",
+            "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+          }
+        ]
+      },
+      {
+        "view_id": "policy",
+        "body": "Company news drove the decline. The jobs report also lowered bond yields.",
+        "keep_wondering": "Will lower yields cushion stocks?",
         "claims": [
           {
             "sentence_id": "companies-policy-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
           },
           {
             "sentence_id": "companies-policy-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
           }
         ]
       }
@@ -90,15 +181,15 @@
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+        "href": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
       }
     ],
-    "data_note": "Nvidia fell 3%; the S&P 500 slipped less than 0.1%.",
+    "data_note": "Nvidia fell 7.3%; the Nasdaq lost roughly 2.6% by midafternoon.",
     "claims": [
       {
         "sentence_id": "companies-commentary-1",
         "type": "fact",
-        "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+        "evidence": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
       },
       {
         "sentence_id": "companies-commentary-2",
@@ -108,134 +199,26 @@
     ]
   },
   {
-    "topic_tag": "interest_rates_and_yields",
-    "headline": "Long-Term Yield Edges Higher",
+    "topic_tag": "consumer",
+    "headline": "Consumer Sentiment Improves",
     "headline_evidence": {
-      "bucket": "interest_rates_and_yields",
-      "rule": "The 10-year Treasury yield rose from Tuesday’s close.",
-      "data": "The 10-year yield increased to 5.08% from 5.06%."
+      "bucket": "consumer",
+      "rule": "Preliminary December sentiment exceeded November and forecasts.",
+      "data": "Sentiment rose to 55.7 from 51.5; one-year inflation expectations fell to 3.5%."
     },
-    "commentary": "The Treasury yield reached 5.08%. Higher yields can keep borrowing expensive.",
+    "commentary": "Consumer sentiment rose to 55.7. One-year inflation expectations fell to 3.5%.",
     "defines": [
       {
-        "term": "Treasury yield",
-        "definition": "The return implied by the price of U.S. government debt.",
-        "used_by_and_why": "It influences mortgages, corporate loans, and asset valuations."
+        "term": "consumer sentiment",
+        "definition": "A survey of household views about finances and the economy.",
+        "used_by_and_why": "Sentiment can help show willingness to spend."
       }
     ],
     "explains": [
       {
-        "anchor_text": "Treasury yield",
-        "why": "It influences mortgages, corporate loans, and asset valuations.",
-        "other_reading": "The 10-year yield increased to 5.08% from 5.06%."
-      }
-    ],
-    "visual": null,
-    "visual_gate": {
-      "passed": false,
-      "failures": [
-        "Verified text is clearer than a compact visual."
-      ],
-      "needs_human_check": false
-    },
-    "views": [
-      {
-        "view_id": "business",
-        "body": "Higher long-term yields can raise financing costs. Investment decisions may become harder.",
-        "keep_wondering": "Will yields stay above 5%?",
-        "claims": [
-          {
-            "sentence_id": "interest_rates_and_yields-business-1",
-            "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          },
-          {
-            "sentence_id": "interest_rates_and_yields-business-2",
-            "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          }
-        ]
-      },
-      {
-        "view_id": "policy",
-        "body": "Long yields remained elevated. Friday’s jobs report could change rate expectations.",
-        "keep_wondering": "Will labor data change rate expectations?",
-        "claims": [
-          {
-            "sentence_id": "interest_rates_and_yields-policy-1",
-            "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          },
-          {
-            "sentence_id": "interest_rates_and_yields-policy-2",
-            "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          }
-        ]
-      },
-      {
-        "view_id": "dealer",
-        "body": "Bond prices fell as yields increased. Demand at current levels remains important.",
-        "keep_wondering": "Will buyers return above 5%?",
-        "claims": [
-          {
-            "sentence_id": "interest_rates_and_yields-dealer-1",
-            "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          },
-          {
-            "sentence_id": "interest_rates_and_yields-dealer-2",
-            "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-          }
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "name": "Cboe",
-        "href": "https://www.cboe.com/us/indices/dashboard/tnx/"
-      },
-      {
-        "name": "The Associated Press",
-        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-      }
-    ],
-    "data_note": "The 10-year yield increased to 5.08% from 5.06%.",
-    "claims": [
-      {
-        "sentence_id": "interest_rates_and_yields-commentary-1",
-        "type": "fact",
-        "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-      },
-      {
-        "sentence_id": "interest_rates_and_yields-commentary-2",
-        "type": "mechanism",
-        "evidence": "https://www.cboe.com/us/indices/dashboard/tnx/"
-      }
-    ]
-  },
-  {
-    "topic_tag": "oil_and_energy",
-    "headline": "Oil Extends Its Advance",
-    "headline_evidence": {
-      "bucket": "oil_and_energy",
-      "rule": "Brent crude increased for a second session as supply risks persisted.",
-      "data": "Brent rose 0.6% to $95.33 per barrel."
-    },
-    "commentary": "Brent crude rose 0.6% to $95.33. Gulf supply routes remained vulnerable.",
-    "defines": [
-      {
-        "term": "Brent crude",
-        "definition": "A global benchmark price for oil delivered from the North Sea.",
-        "used_by_and_why": "It influences fuel, shipping, and production costs."
-      }
-    ],
-    "explains": [
-      {
-        "anchor_text": "Brent crude",
-        "why": "It influences fuel, shipping, and production costs.",
-        "other_reading": "Brent rose 0.6% to $95.33 per barrel."
+        "anchor_text": "consumer sentiment",
+        "why": "Sentiment can help show willingness to spend.",
+        "other_reading": "Sentiment rose to 55.7 from 51.5; one-year inflation expectations fell to 3.5%."
       }
     ],
     "visual": null,
@@ -249,77 +232,77 @@
     "views": [
       {
         "view_id": "household",
-        "body": "Higher oil can raise fuel and delivery costs. Effects depend on persistence.",
-        "keep_wondering": "Will oil remain above $95?",
+        "body": "Confidence improved from November. Expected inflation also declined.",
+        "keep_wondering": "Will better confidence support spending?",
         "claims": [
           {
-            "sentence_id": "oil_and_energy-household-1",
+            "sentence_id": "consumer-household-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://data.sca.isr.umich.edu/"
           },
           {
-            "sentence_id": "oil_and_energy-household-2",
+            "sentence_id": "consumer-household-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://data.sca.isr.umich.edu/"
           }
         ]
       },
       {
         "view_id": "business",
-        "body": "Energy and shipping costs stayed elevated. Margins may face pressure.",
-        "keep_wondering": "Can firms absorb higher costs?",
+        "body": "Stronger sentiment can support demand. Actual sales remain the firmer test.",
+        "keep_wondering": "Will retail sales improve?",
         "claims": [
           {
-            "sentence_id": "oil_and_energy-business-1",
+            "sentence_id": "consumer-business-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://data.sca.isr.umich.edu/"
           },
           {
-            "sentence_id": "oil_and_energy-business-2",
+            "sentence_id": "consumer-business-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://data.sca.isr.umich.edu/"
           }
         ]
       },
       {
-        "view_id": "global",
-        "body": "Gulf exports continued. Key routes remained vulnerable.",
-        "keep_wondering": "Will supply disruptions intensify?",
+        "view_id": "policy",
+        "body": "Inflation expectations declined. Policymakers still face elevated price growth.",
+        "keep_wondering": "Will official inflation also cool?",
         "claims": [
           {
-            "sentence_id": "oil_and_energy-global-1",
+            "sentence_id": "consumer-policy-1",
             "type": "fact",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://data.sca.isr.umich.edu/"
           },
           {
-            "sentence_id": "oil_and_energy-global-2",
+            "sentence_id": "consumer-policy-2",
             "type": "mechanism",
-            "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+            "evidence": "https://data.sca.isr.umich.edu/"
           }
         ]
       }
     ],
     "sources": [
       {
-        "name": "U.S. Energy Information Administration",
-        "href": "https://www.eia.gov/petroleum/supply/weekly/"
+        "name": "University of Michigan",
+        "href": "https://data.sca.isr.umich.edu/"
       },
       {
         "name": "The Associated Press",
-        "href": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+        "href": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
       }
     ],
-    "data_note": "Brent rose 0.6% to $95.33 per barrel.",
+    "data_note": "Sentiment rose to 55.7 from 51.5; one-year inflation expectations fell to 3.5%.",
     "claims": [
       {
-        "sentence_id": "oil_and_energy-commentary-1",
+        "sentence_id": "consumer-commentary-1",
         "type": "fact",
-        "evidence": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+        "evidence": "https://data.sca.isr.umich.edu/"
       },
       {
-        "sentence_id": "oil_and_energy-commentary-2",
+        "sentence_id": "consumer-commentary-2",
         "type": "mechanism",
-        "evidence": "https://www.eia.gov/petroleum/supply/weekly/"
+        "evidence": "https://data.sca.isr.umich.edu/"
       }
     ]
   }

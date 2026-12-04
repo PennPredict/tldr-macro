@@ -1,20 +1,20 @@
 [
   {
+    "topic_tag": "jobs_and_wages",
+    "outlook_effect": "changes",
+    "assessment": "Hiring momentum weakened sharply.",
+    "what_to_watch": "Whether job losses persist."
+  },
+  {
     "topic_tag": "companies",
     "outlook_effect": "reinforces",
-    "assessment": "Market leadership remained uneven.",
-    "what_to_watch": "Whether broader gains continue."
+    "assessment": "AI leadership remained fragile.",
+    "what_to_watch": "Whether selling broadens."
   },
   {
-    "topic_tag": "interest_rates_and_yields",
+    "topic_tag": "consumer",
     "outlook_effect": "reinforces",
-    "assessment": "Long-term borrowing costs stayed elevated.",
-    "what_to_watch": "Whether jobs data lifts yields."
-  },
-  {
-    "topic_tag": "oil_and_energy",
-    "outlook_effect": "reinforces",
-    "assessment": "Oil supply risks remained high.",
-    "what_to_watch": "Whether Gulf exports stay stable."
+    "assessment": "Confidence improved from low levels.",
+    "what_to_watch": "Whether spending follows."
   }
 ]
