@@ -8,7 +8,7 @@ import {generateSummary} from '../lib/edition-summary.mjs';
 const sans = DM_Sans({ variable: '--font-sans', subsets: ['latin'] });
 const serif = Newsreader({ variable: '--font-serif', subsets: ['latin'] });
 const longSummary=generateSummary(edition).sentence;
-const ogUrl='https://tldrmacro.com/social-card.png',ogAlt='TL;DR Macro. Market intelligence, for everyone.';
+const ogUrl='https://tldrmacro.com/social-card.png',ogAlt='TL;DR Macro logo.';
 const socialTitle='TL;DR Macro | Market intelligence, for everyone';
 const socialDescription='A concise, source-backed briefing that explains what changed, why it matters, and how the economic picture fits together.';
 

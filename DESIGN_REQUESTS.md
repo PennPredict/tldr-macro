@@ -114,3 +114,5 @@ Approved by the user's repeated requests to include many market snapshots and sp
 Approved by the user in chat. Add a dedicated 1200×630 social-sharing image using the existing navy, teal, blue, logo, and editorial typography; make “TL;DR Macro” and “Market intelligence, for everyone” prominent with minimal visual clutter. Change only server-rendered Open Graph and Twitter metadata and the social-image generator. Do not change the visible website.
 
 Follow-up approval: remove the redundant decorative logo mark from the card’s upper-right corner while retaining the primary left-aligned logo.
+
+Second follow-up approval: simplify the social card to the logo and project name only. Remove the slogan, supporting copy, date, and website label from the image.
