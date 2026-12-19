@@ -1,5 +1,5 @@
 {
-  "visual": "image",
+  "visual": "none",
   "visual_mobile": "hidden",
   "headline_max_words": 6,
   "summary_max_words": 15,

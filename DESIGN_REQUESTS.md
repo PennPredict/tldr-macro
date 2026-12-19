@@ -1,5 +1,9 @@
 # Design requests
 
+## 2026-12-19 — Full-width text-only hero
+
+Approved by the user in chat with a screenshot of the current hero. Remove the decorative convergence image from the homepage hero and let the briefing copy use the full available width. Keep desktop headlines on one line when they fit, preserve natural wrapping on narrower screens, and leave all page content, typography families, colors, section order, data, and interactions unchanged.
+
 ## 2026-11-11 — Progressive-disclosure prose reduction
 
 Approved by the user in chat. Preserve the existing navy/teal brand, typography, logo, data, links, archives, RSS, methodology, accessibility, and mobile behavior while reducing default-visible homepage prose to 700 words or fewer. Collapse theme evidence and release detail, hide explicitly flagged unavailable theme horizons, merge daily-story outlook into significance, render markets as compact sparkline rows, shorten section titles, move the connections caveat into an info popover, and remove the completion tagline. Keep collapsed material in the DOM, add explicit data-availability flags and generation budgets, and report visible prose and overlong sentences at build time.
