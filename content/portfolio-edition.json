@@ -1,0 +1,164 @@
+{
+  "edition_date": "2026-12-04",
+  "published_at": "2026-12-04T16:30:00-05:00",
+  "cutoff": "U.S. market close, 4:00 PM ET",
+  "label": "Sample Edition",
+  "headline": "Weak hiring and AI doubts pull stocks lower",
+  "summary": [
+    "U.S. payrolls unexpectedly fell by 6,000 in November, showing that hiring had lost momentum even as unemployment held near 4%.",
+    "Treasury yields eased after the report, but that relief did not lift stocks: renewed doubts about AI profits pushed the Nasdaq down 2.4%.",
+    "Oil also declined while gold rose, leaving investors with a mixed picture of slower labor demand, persistent geopolitical risk, and an approaching Federal Reserve decision."
+  ],
+  "hero_image": {
+    "src": "/nyse-facade-cc0.jpg",
+    "alt": "The New York Stock Exchange facade on Broad Street",
+    "credit": "Ryan Schwark / Wikimedia Commons · CC0",
+    "href": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg"
+  },
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": 7297.07,
+      "display_value": "7,297.07",
+      "change": -1.47,
+      "display_change": "−1.47%",
+      "unit": "index",
+      "dates": ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "points": [7344.73, 7404.20, 7401.26, 7405.98, 7297.07],
+      "source": "Associated Press",
+      "href": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": 24186.78,
+      "display_value": "24,186.78",
+      "change": -2.37,
+      "display_change": "−2.37%",
+      "unit": "index",
+      "dates": ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "points": [24479.21, 24800.05, 24689.01, 24773.02, 24186.78],
+      "source": "Associated Press",
+      "href": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+    },
+    {
+      "name": "Dow Jones",
+      "value": 50760.79,
+      "display_value": "50,760.79",
+      "change": -0.77,
+      "display_change": "−0.77%",
+      "unit": "index",
+      "dates": ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "points": [50823.73, 50935.33, 51257.32, 51156.87, 50760.79],
+      "source": "Associated Press",
+      "href": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+    },
+    {
+      "name": "10-year Treasury",
+      "value": 5.01,
+      "display_value": "5.01%",
+      "change": -7,
+      "display_change": "−7 bp",
+      "unit": "yield",
+      "dates": ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "points": [4.93, 5.06, 5.08, 5.08, 5.01],
+      "source": "U.S. Treasury / AP",
+      "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+    },
+    {
+      "name": "WTI crude futures",
+      "value": 83.15,
+      "display_value": "$83.15",
+      "change": -1.43,
+      "display_change": "−1.43%",
+      "unit": "Jan. 2027 futures",
+      "dates": ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "points": [82.40, 86.41, 86.99, 84.36, 83.15],
+      "source": "NYMEX settlement recap",
+      "href": "https://yieldreport.com.au/equity-4-december-2026/"
+    },
+    {
+      "name": "Gold futures",
+      "value": 3756.40,
+      "display_value": "$3,756.40",
+      "change": 0.34,
+      "display_change": "+0.34%",
+      "unit": "Dec. 2026 futures",
+      "dates": ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"],
+      "points": [3637.70, 3600.40, 3651.90, 3743.80, 3756.40],
+      "source": "COMEX settlement recap",
+      "href": "https://invvex.com/en/why/gcz26/2026-12-04-ny"
+    }
+  ],
+  "developments": [
+    {
+      "accent": "mint",
+      "headline": "Hiring stalled in November",
+      "what": "Employers cut 6,000 jobs, far below the 90,000 gain economists expected. September and October payrolls were also revised down by a combined 54,000.",
+      "why": "Slower hiring can weaken household income and spending. It also gives the Fed more reason to weigh growth risks against inflation.",
+      "bigger": "The report deepened a months-long slowdown in job creation, rather than proving that the economy had entered recession.",
+      "source": "Bureau of Labor Statistics",
+      "href": "https://www.bls.gov/news.release/empsit.htm"
+    },
+    {
+      "accent": "blue",
+      "headline": "Bond yields eased, but stayed high",
+      "what": "The 10-year Treasury yield fell about seven basis points to 5.01% after the jobs report. A basis point is one-hundredth of a percentage point.",
+      "why": "Treasury yields influence mortgages, corporate borrowing, and stock valuations. A 5% benchmark still keeps financing expensive across the economy.",
+      "bigger": "The daily decline softened rate pressure but did not reverse the higher-yield environment built during the autumn.",
+      "source": "U.S. Treasury and AP",
+      "href": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+    },
+    {
+      "accent": "lavender",
+      "headline": "AI doubts hit a concentrated market",
+      "what": "The Nasdaq sank 2.4% as Nvidia and other AI-linked shares fell. The broader S&P 500 lost 1.5%, while the Dow declined 0.8%.",
+      "why": "Large technology firms carry heavy index weights, so doubts about AI profits can move retirement accounts even when many companies are steadier.",
+      "bigger": "The selloff challenged high expectations for AI returns but did not erase the sector’s longer-term investment boom.",
+      "source": "Associated Press",
+      "href": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+    },
+    {
+      "accent": "amber",
+      "headline": "Oil fell while gold advanced",
+      "what": "WTI crude futures settled 1.4% lower at $83.15, while December gold futures added 0.3% to $3,756.40.",
+      "why": "Cheaper oil can reduce fuel and shipping pressure. Gold often attracts demand when investors want protection from economic or geopolitical uncertainty.",
+      "bigger": "The divergence reinforced a mixed outlook: softer near-term energy costs alongside persistent demand for defensive assets.",
+      "source": "Market settlement reports",
+      "href": "https://yieldreport.com.au/equity-4-december-2026/"
+    }
+  ],
+  "connections": [
+    {"icon": "↓", "title": "Hiring weakened", "text": "November payrolls fell and prior months were revised lower."},
+    {"icon": "🏛", "title": "Rate pressure eased", "text": "Softer labor demand reduced some pressure for tighter policy."},
+    {"icon": "%", "title": "Treasury yields fell", "text": "The 10-year yield declined, though it remained near 5%."},
+    {"icon": "↘", "title": "AI shares still slid", "text": "Profit concerns outweighed the support from lower yields."},
+    {"icon": "△", "title": "The signal stayed mixed", "text": "Lower rates helped, but weaker hiring raised growth questions."}
+  ],
+  "notable": [
+    {"icon": "◫", "headline": "Services activity remained firm", "text": "The ISM services index rose to 55.8 in November, signaling expansion outside manufacturing.", "source": "ISM", "href": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/services/"},
+    {"icon": "◎", "headline": "Job openings showed resilience", "text": "October openings rose to 7.74 million, a counterweight to the weak monthly payroll figure.", "source": "BLS JOLTS", "href": "https://www.bls.gov/news.release/jolts.htm"},
+    {"icon": "◇", "headline": "Oil retraced its early-week surge", "text": "WTI ended below Monday’s level after jumping nearly 5% Tuesday on supply fears.", "source": "Energy market reports", "href": "https://www.eia.gov/petroleum/supply/weekly/"},
+    {"icon": "◉", "headline": "Gold held its defensive bid", "text": "Gold finished higher for a third session as investors balanced labor weakness and geopolitical risk.", "source": "COMEX recap", "href": "https://invvex.com/en/why/gcz26/2026-12-04-ny"}
+  ],
+  "calendar": [
+    {"date": "DEC 8", "title": "Productivity and costs", "text": "Labor-cost growth would shape the inflation outlook before the Fed decision.", "paths": "Faster productivity could ease cost pressure; faster unit costs could reinforce inflation risk.", "href": "https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"date": "DEC 9", "title": "Federal Reserve decision", "text": "Officials would set rates and publish updated economic projections.", "paths": "A firmer stance could lift yields; a softer path could ease borrowing pressure.", "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+    {"date": "DEC 10", "title": "Consumer Price Index", "text": "November inflation would show how quickly household price pressure was changing.", "paths": "Hotter inflation could support higher rates; cooler inflation could increase policy flexibility.", "href": "https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"date": "DEC 15", "title": "Producer Price Index", "text": "Wholesale prices would reveal cost pressure before it reaches consumers.", "paths": "Higher input costs can squeeze margins or reach retail prices; softer costs can relieve both.", "href": "https://www.bls.gov/schedule/2026/12_sched_list.htm"}
+  ],
+  "bottom_line": {
+    "headline": "The economy sent two different signals.",
+    "text": "Hiring weakened enough to pull bond yields lower, but not enough to reassure stock investors worried about expensive AI expectations. The day reinforced a late-cycle tension: growth was cooling while borrowing costs and geopolitical risks remained elevated.",
+    "takeaways": [
+      "Payroll growth had slowed materially.",
+      "High Treasury yields still constrained borrowers.",
+      "AI concentration amplified the equity decline.",
+      "Oil relief did not eliminate geopolitical risk."
+    ]
+  },
+  "verification": {
+    "status": "verified historical sample",
+    "checked_at": "2026-12-19",
+    "notes": "Closing observations only. No live API dependency. Market moves recomputed from the displayed prior close."
+  }
+}

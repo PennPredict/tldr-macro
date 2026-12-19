@@ -4,6 +4,10 @@
 
 Approved by the user in chat with a screenshot of the current hero. Remove the decorative convergence image from the homepage hero and let the briefing copy use the full available width. Keep desktop headlines on one line when they fit, preserve natural wrapping on narrower screens, and leave all page content, typography families, colors, section order, data, and interactions unchanged.
 
+## 2026-11-26 — Evidence-first layered story depth
+
+Approved by the user in the supplied implementation specification. Reuse existing Today cards and view disclosure tokens while adding a concise “What’s different from last time” line and an Analysis disclosure. Keep new optional strips behind default-off feature flags. Update only the Today and archive baselines whose text structure changes. Do not commit, push, publish, or deploy.
+
 ## 2026-11-11 — Progressive-disclosure prose reduction
 
 Approved by the user in chat. Preserve the existing navy/teal brand, typography, logo, data, links, archives, RSS, methodology, accessibility, and mobile behavior while reducing default-visible homepage prose to 700 words or fewer. Collapse theme evidence and release detail, hide explicitly flagged unavailable theme horizons, merge daily-story outlook into significance, render markets as compact sparkline rows, shorten section titles, move the connections caveat into an info popover, and remove the completion tagline. Keep collapsed material in the DOM, add explicit data-availability flags and generation budgets, and report visible prose and overlong sentences at build time.
@@ -116,3 +120,7 @@ Approved by the user in chat. Add a dedicated 1200×630 social-sharing image usi
 Follow-up approval: remove the redundant decorative logo mark from the card’s upper-right corner while retaining the primary left-aligned logo.
 
 Second follow-up approval: simplify the social card to the logo and project name only. Remove the slogan, supporting copy, date, and website label from the image.
+
+## 2026-12-19 — Restore original portfolio-edition UI
+
+Approved by the user in the supplied specification and definitive reference image. Restore the homepage to the original editorial hierarchy: branded header, two-column photographic brief, six market cards, four development cards, horizontal connections band, four secondary updates, two-column calendar and bottom line. Preserve the navy/teal brand and existing data infrastructure while serving a fixed, verified December 4, 2026 sample edition that automated daily refreshes cannot overwrite.
