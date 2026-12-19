@@ -128,3 +128,5 @@ Approved by the user in the supplied specification and definitive reference imag
 Follow-up approval: remove the three-paragraph summary beneath the portfolio hero headline while retaining its source-backed text in the edition data.
 
 Second follow-up approval: replace the NYSE facade photograph with the user-approved blue-hour Lower Manhattan cover image featuring a restrained teal market-line motif.
+
+Third follow-up approval: remove the date badge overlaid on the hero image; retain the edition date in the page header.

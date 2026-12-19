@@ -19,7 +19,7 @@ export default function PortfolioEdition(){
 
     <section className="portfolio-hero" aria-labelledby="portfolio-title">
       <div className="portfolio-hero-copy"><p className="portfolio-kicker">Today&apos;s brief</p><h1 id="portfolio-title">{edition.headline}</h1></div>
-      <figure className="portfolio-photo"><img src={edition.hero_image.src} alt={edition.hero_image.alt}/><time dateTime={edition.edition_date}>DEC 4<br/>2026</time><figcaption><a href={edition.hero_image.href} target="_blank" rel="noreferrer">{edition.hero_image.credit}</a></figcaption></figure>
+      <figure className="portfolio-photo"><img src={edition.hero_image.src} alt={edition.hero_image.alt}/><figcaption><a href={edition.hero_image.href} target="_blank" rel="noreferrer">{edition.hero_image.credit}</a></figcaption></figure>
     </section>
 
     <section className="portfolio-market" aria-labelledby="markets-title"><div className="portfolio-section-head"><h2 id="markets-title">Market Snapshot</h2><p>Friday close · five trading days</p></div><div className="portfolio-market-grid">{edition.markets.map(market=><a className="portfolio-market-card" href={market.href} target="_blank" rel="noreferrer" key={market.name}><span>{market.name}</span><div><strong>{market.display_value}</strong><b data-direction={market.change>0?"up":market.change<0?"down":"flat"}>{market.change>0?"▲":"▼"} {market.display_change}</b></div><Sparkline market={market}/><small>{market.unit}</small></a>)}</div></section>
