@@ -126,3 +126,5 @@ Second follow-up approval: simplify the social card to the logo and project name
 Approved by the user in the supplied specification and definitive reference image. Restore the homepage to the original editorial hierarchy: branded header, two-column photographic brief, six market cards, four development cards, horizontal connections band, four secondary updates, two-column calendar and bottom line. Preserve the navy/teal brand and existing data infrastructure while serving a fixed, verified December 4, 2026 sample edition that automated daily refreshes cannot overwrite.
 
 Follow-up approval: remove the three-paragraph summary beneath the portfolio hero headline while retaining its source-backed text in the edition data.
+
+Second follow-up approval: replace the NYSE facade photograph with the user-approved blue-hour Lower Manhattan cover image featuring a restrained teal market-line motif.
