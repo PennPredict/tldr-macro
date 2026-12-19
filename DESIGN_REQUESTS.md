@@ -132,3 +132,5 @@ Second follow-up approval: replace the NYSE facade photograph with the user-appr
 Third follow-up approval: remove the date badge overlaid on the hero image; retain the edition date in the page header.
 
 Fourth follow-up approval: remove the TL;DR Macro logo from the page header, keep the edition metadata right-aligned, and retain the TL;DR Macro name in the footer.
+
+Fifth follow-up approval: remove the visible arrow symbols beside What to Watch Next items and preserve their sources by linking the event titles.
