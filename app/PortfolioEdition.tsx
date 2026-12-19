@@ -18,7 +18,7 @@ export default function PortfolioEdition(){
     </header>
 
     <section className="portfolio-hero" aria-labelledby="portfolio-title">
-      <div className="portfolio-hero-copy"><p className="portfolio-kicker">Today&apos;s brief</p><h1 id="portfolio-title">{edition.headline}</h1><div className="portfolio-summary">{edition.summary.map(sentence=><p key={sentence}>{sentence}</p>)}</div></div>
+      <div className="portfolio-hero-copy"><p className="portfolio-kicker">Today&apos;s brief</p><h1 id="portfolio-title">{edition.headline}</h1></div>
       <figure className="portfolio-photo"><img src={edition.hero_image.src} alt={edition.hero_image.alt}/><time dateTime={edition.edition_date}>DEC 4<br/>2026</time><figcaption><a href={edition.hero_image.href} target="_blank" rel="noreferrer">{edition.hero_image.credit}</a></figcaption></figure>
     </section>
 
