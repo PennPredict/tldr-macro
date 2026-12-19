@@ -17,4 +17,4 @@ const socialSvg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="63
   <rect width="1200" height="630" fill="#08131e"/>
   <image href="data:image/png;base64,${logoWithoutTagline}" x="80" y="235" width="1040" height="159" preserveAspectRatio="xMidYMid meet"/>
 </svg>`;
-const socialFile=path.join(process.cwd(),"public","social-card.png");await sharp(Buffer.from(socialSvg)).png().toFile(socialFile);const socialMetadata=await sharp(socialFile).metadata();if(socialMetadata.width!==1200||socialMetadata.height!==630)throw new Error(`Social card must be 1200x630; received ${socialMetadata.width}x${socialMetadata.height}`);console.log(`Generated ${path.basename(socialFile)} at 1200x630; alt: TL;DR Macro logo.`);
+const socialFile=path.join(process.cwd(),"public","social-card-logo.png");await sharp(Buffer.from(socialSvg)).png().toFile(socialFile);const socialMetadata=await sharp(socialFile).metadata();if(socialMetadata.width!==1200||socialMetadata.height!==630)throw new Error(`Social card must be 1200x630; received ${socialMetadata.width}x${socialMetadata.height}`);console.log(`Generated ${path.basename(socialFile)} at 1200x630; alt: TL;DR Macro logo.`);
