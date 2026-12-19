@@ -130,3 +130,5 @@ Follow-up approval: remove the three-paragraph summary beneath the portfolio her
 Second follow-up approval: replace the NYSE facade photograph with the user-approved blue-hour Lower Manhattan cover image featuring a restrained teal market-line motif.
 
 Third follow-up approval: remove the date badge overlaid on the hero image; retain the edition date in the page header.
+
+Fourth follow-up approval: remove the TL;DR Macro logo from the page header, keep the edition metadata right-aligned, and retain the TL;DR Macro name in the footer.

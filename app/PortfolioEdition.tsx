@@ -1,4 +1,3 @@
-import Link from "next/link";
 import edition from "../content/portfolio-edition.json";
 
 type Market=(typeof edition.markets)[number];
@@ -13,7 +12,7 @@ export default function PortfolioEdition(){
   const date=new Intl.DateTimeFormat("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric",timeZone:"America/New_York"}).format(new Date(edition.published_at));
   return <main className="portfolio" id="top">
     <header className="portfolio-header">
-      <Link href="#top" aria-label="TL;DR Macro home" className="portfolio-brand"><img src="/tldr-macro-logo-wide.png" alt="TL;DR Macro"/></Link>
+      <span aria-hidden="true"/>
       <div className="portfolio-edition"><span>{edition.label}</span><time dateTime={edition.published_at}>{date}</time></div>
     </header>
 
