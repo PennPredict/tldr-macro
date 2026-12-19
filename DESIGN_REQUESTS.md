@@ -109,3 +109,8 @@ Approved by the user in the supplied specification. Replace the compact theme su
 ## 2026-11-18 — Render all verified daily market snapshots
 
 Approved by the user's repeated requests to include many market snapshots and specifically retain gold and silver. Correct the existing compact Markets grouping so its identifiers match the verified daily dataset and all seven approved rows render. Preserve the established row design, asset-class order, responsive behavior, and data gates.
+## 2026-12-19 — Dedicated LinkedIn sharing card
+
+Approved by the user in chat. Add a dedicated 1200×630 social-sharing image using the existing navy, teal, blue, logo, and editorial typography; make “TL;DR Macro” and “Market intelligence, for everyone” prominent with minimal visual clutter. Change only server-rendered Open Graph and Twitter metadata and the social-image generator. Do not change the visible website.
+
+Follow-up approval: remove the redundant decorative logo mark from the card’s upper-right corner while retaining the primary left-aligned logo.
